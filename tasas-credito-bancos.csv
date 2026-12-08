@@ -1,0 +1,129 @@
+product_key,product_label,slug,entity,entity_clean,entity_type,rate_ea,min_rate_ea,max_rate_ea,disbursed_cop,loans,share_pct,rank,low_sample,delta_bps_12w,market_rate_ea,window_start,window_end,fecha_corte
+vivienda-vis,Vivienda VIS (pesos),fondo-nacional-del-ahorro,Fondo Nacional del Ahorro,Fondo Nacional del Ahorro,INSTITUCIÓN OFICIAL ESPECIAL,11.54,9.5,13.6,67207014509,581,10.63,1,false,,14.26,2026-11-06,2026-11-27,2026-11-27
+vivienda-vis,Vivienda VIS (pesos),bbva-colombia,BBVA Colombia,BBVA Colombia,BC-ESTABLECIMIENTO BANCARIO,13.18,11.63,16.16,43167002446,409,6.83,2,false,,14.26,2026-11-06,2026-11-27,2026-11-27
+vivienda-vis,Vivienda VIS (pesos),av-villas,AV Villas,AV Villas,BC-ESTABLECIMIENTO BANCARIO,13.99,12.4,15.9,11819862918,100,1.87,3,false,,14.26,2026-11-06,2026-11-27,2026-11-27
+vivienda-vis,Vivienda VIS (pesos),banco-de-bogota,Banco de Bogotá,Banco de Bogotá,BC-ESTABLECIMIENTO BANCARIO,14.44,10.88,16.35,84428812270,634,13.36,4,false,,14.26,2026-11-06,2026-11-27,2026-11-27
+vivienda-vis,Vivienda VIS (pesos),banco-agrario,Banagrario,Banco Agrario,BC-ESTABLECIMIENTO BANCARIO,14.46,5,14.8,12050837469,143,1.91,5,false,,14.26,2026-11-06,2026-11-27,2026-11-27
+vivienda-vis,Vivienda VIS (pesos),banco-davivienda,Banco Davivienda,Banco Davivienda,BC-ESTABLECIMIENTO BANCARIO,14.54,13.6,16.15,203426743722,1653,32.19,6,false,,14.26,2026-11-06,2026-11-27,2026-11-27
+vivienda-vis,Vivienda VIS (pesos),confiar,Confiar,Confiar,COOPERATIVAS DE CARÁCTER FINANCIERO,14.59,13.1,14.75,5229579859,65,0.83,7,false,,14.26,2026-11-06,2026-11-27,2026-11-27
+vivienda-vis,Vivienda VIS (pesos),banco-caja-social,Banco Caja Social S.A.,Banco Caja Social,BC-ESTABLECIMIENTO BANCARIO,14.62,8,16.3,70348755080,836,11.13,8,false,,14.26,2026-11-06,2026-11-27,2026-11-27
+vivienda-vis,Vivienda VIS (pesos),banco-de-occidente,Banco de Occidente,Banco de Occidente,BC-ESTABLECIMIENTO BANCARIO,15.18,7,17,5579381173,41,0.88,9,false,,14.26,2026-11-06,2026-11-27,2026-11-27
+vivienda-vis,Vivienda VIS (pesos),bancolombia,Bancolombia,Bancolombia,BC-ESTABLECIMIENTO BANCARIO,15.2,13,15.9,125118148301,961,19.8,10,false,,14.26,2026-11-06,2026-11-27,2026-11-27
+vivienda-vis,Vivienda VIS (pesos),bancoomeva,Bancoomeva,Bancoomeva,BC-ESTABLECIMIENTO BANCARIO,14.26,13.42,15.8,124000000,2,0.02,,true,,14.26,2026-11-06,2026-11-27,2026-11-27
+vivienda-vis,Vivienda VIS (pesos),cotrafa,Cotrafa,Cotrafa,COOPERATIVAS DE CARÁCTER FINANCIERO,15.58,12.01,16.25,1033306996,13,0.16,,true,,14.26,2026-11-06,2026-11-27,2026-11-27
+vivienda-vis,Vivienda VIS (pesos),banco-union,Banco Unión,Banco Unión,BC-ESTABLECIMIENTO BANCARIO,16.99,16.97,17,2165188107,16,0.34,,true,,14.26,2026-11-06,2026-11-27,2026-11-27
+vivienda-vis,Vivienda VIS (pesos),credifamilia,Credifamilia,Credifamilia,CF-COMPAÑÍA DE FINANCIAMIENTO,16.99,16.99,16.99,261776546,4,0.04,,true,,14.26,2026-11-06,2026-11-27,2026-11-27
+vivienda-novis,Vivienda No VIS (pesos),fondo-nacional-del-ahorro,Fondo Nacional del Ahorro,Fondo Nacional del Ahorro,INSTITUCIÓN OFICIAL ESPECIAL,12.41,10.59,13.6,34898779070,138,4.49,1,false,,15.33,2026-11-06,2026-11-27,2026-11-27
+vivienda-novis,Vivienda No VIS (pesos),av-villas,AV Villas,AV Villas,BC-ESTABLECIMIENTO BANCARIO,14.27,12.8,16.2,45688315314,163,5.88,2,false,,15.33,2026-11-06,2026-11-27,2026-11-27
+vivienda-novis,Vivienda No VIS (pesos),banco-agrario,Banagrario,Banco Agrario,BC-ESTABLECIMIENTO BANCARIO,14.68,5,15.3,11037364667,73,1.42,3,false,,15.33,2026-11-06,2026-11-27,2026-11-27
+vivienda-novis,Vivienda No VIS (pesos),bbva-colombia,BBVA Colombia,BBVA Colombia,BC-ESTABLECIMIENTO BANCARIO,14.92,12.9,17.49,63154089855,277,8.13,4,false,,15.33,2026-11-06,2026-11-27,2026-11-27
+vivienda-novis,Vivienda No VIS (pesos),banco-de-occidente,Banco de Occidente,Banco de Occidente,BC-ESTABLECIMIENTO BANCARIO,14.99,7,18.23,48190316455,151,6.2,5,false,,15.33,2026-11-06,2026-11-27,2026-11-27
+vivienda-novis,Vivienda No VIS (pesos),banco-davivienda,Banco Davivienda,Banco Davivienda,BC-ESTABLECIMIENTO BANCARIO,15.53,8,16.65,175987675424,694,22.66,6,false,,15.33,2026-11-06,2026-11-27,2026-11-27
+vivienda-novis,Vivienda No VIS (pesos),banco-caja-social,Banco Caja Social S.A.,Banco Caja Social,BC-ESTABLECIMIENTO BANCARIO,15.65,8,17.8,44129497849,287,5.68,7,false,,15.33,2026-11-06,2026-11-27,2026-11-27
+vivienda-novis,Vivienda No VIS (pesos),banco-de-bogota,Banco de Bogotá,Banco de Bogotá,BC-ESTABLECIMIENTO BANCARIO,15.71,11.09,17.74,112835913028,622,14.53,8,false,,15.33,2026-11-06,2026-11-27,2026-11-27
+vivienda-novis,Vivienda No VIS (pesos),bancolombia,Bancolombia,Bancolombia,BC-ESTABLECIMIENTO BANCARIO,15.74,14.5,17.6,230578355413,850,29.69,9,false,,15.33,2026-11-06,2026-11-27,2026-11-27
+vivienda-novis,Vivienda No VIS (pesos),banco-serfinanza,Banco Serfinanza S.A.,Banco Serfinanza,BC-ESTABLECIMIENTO BANCARIO,15.18,14.71,15.8,1414873694,2,0.18,,true,,15.33,2026-11-06,2026-11-27,2026-11-27
+vivienda-novis,Vivienda No VIS (pesos),confiar,Confiar,Confiar,COOPERATIVAS DE CARÁCTER FINANCIERO,15.46,15.3,15.65,987454845,8,0.13,,true,,15.33,2026-11-06,2026-11-27,2026-11-27
+vivienda-novis,Vivienda No VIS (pesos),bancoomeva,Bancoomeva,Bancoomeva,BC-ESTABLECIMIENTO BANCARIO,15.79,14.47,17.6,4452036720,19,0.57,,true,,15.33,2026-11-06,2026-11-27,2026-11-27
+vivienda-novis,Vivienda No VIS (pesos),cotrafa,Cotrafa,Cotrafa,COOPERATIVAS DE CARÁCTER FINANCIERO,16.77,16.77,16.77,600000000,3,0.08,,true,,15.33,2026-11-06,2026-11-27,2026-11-27
+vivienda-novis,Vivienda No VIS (pesos),credifamilia,Credifamilia,Credifamilia,CF-COMPAÑÍA DE FINANCIAMIENTO,16.99,16.99,16.99,124000000,3,0.02,,true,,15.33,2026-11-06,2026-11-27,2026-11-27
+vivienda-novis,Vivienda No VIS (pesos),banco-union,Banco Unión,Banco Unión,BC-ESTABLECIMIENTO BANCARIO,18,18,18,2661661252,10,0.34,,true,,15.33,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,confiar,Confiar,Confiar,COOPERATIVAS DE CARÁCTER FINANCIERO,18.4,14.75,27.95,15089223435,1197,0.38,1,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,credifamilia,Credifamilia,Credifamilia,CF-COMPAÑÍA DE FINANCIAMIENTO,18.56,13.87,28.32,6820790765,322,0.17,2,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,av-villas,AV Villas,AV Villas,BC-ESTABLECIMIENTO BANCARIO,18.94,9.5,28.59,161246326202,3704,4.09,3,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,banco-gnb-sudameris,Banco GNB Sudameris,Banco GNB Sudameris,BC-ESTABLECIMIENTO BANCARIO,19.28,11.57,22.42,7011521870,64,0.18,4,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,banco-de-occidente,Banco de Occidente,Banco de Occidente,BC-ESTABLECIMIENTO BANCARIO,21.03,4.41,28.19,192222016290,3019,4.87,5,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,bancolombia,Bancolombia,Bancolombia,BC-ESTABLECIMIENTO BANCARIO,21.41,0.96,28.32,1004540430782,40769,25.47,6,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,bbva-colombia,BBVA Colombia,BBVA Colombia,BC-ESTABLECIMIENTO BANCARIO,22.09,15,28.56,362188900536,19061,9.18,7,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,bancoomeva,Bancoomeva,Bancoomeva,BC-ESTABLECIMIENTO BANCARIO,22.34,12.68,28.32,42483024872,822,1.08,8,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,lulo-bank,Lulo Bank,Lulo Bank,BC-ESTABLECIMIENTO BANCARIO,22.35,13.6,28.34,76611647465,8745,1.94,9,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,banco-davivienda,Banco Davivienda,Banco Davivienda,BC-ESTABLECIMIENTO BANCARIO,22.46,15.93,28.33,733895160724,34505,18.61,10,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,rappipay,Rappipay,RappiPay,CF-COMPAÑÍA DE FINANCIAMIENTO,22.74,16.06,28.34,36942058971,3537,0.94,11,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,cooperativa-financiera-jfk,JFK Cooperativa Financiera,Cooperativa Financiera JFK,COOPERATIVAS DE CARÁCTER FINANCIERO,22.75,10.56,27.93,61947370737,3342,1.57,12,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,cotrafa,Cotrafa,Cotrafa,COOPERATIVAS DE CARÁCTER FINANCIERO,22.78,16.6,28.5,17614822429,1201,0.45,13,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,banco-de-bogota,Banco de Bogotá,Banco de Bogotá,BC-ESTABLECIMIENTO BANCARIO,22.98,13.79,28.02,718772217983,50478,18.22,14,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,banco-caja-social,Banco Caja Social S.A.,Banco Caja Social,BC-ESTABLECIMIENTO BANCARIO,23.26,17.75,26.7,104512660663,8344,2.65,15,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,banco-falabella,Banco Falabella S.A.,Banco Falabella,BC-ESTABLECIMIENTO BANCARIO,23.47,12.54,28.58,213875061817,18584,5.42,16,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,banco-serfinanza,Banco Serfinanza S.A.,Banco Serfinanza,BC-ESTABLECIMIENTO BANCARIO,23.51,18.02,28.17,9590082382,727,0.24,17,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,nu-colombia,Nu Colombia C.F.,Nu Colombia,CF-COMPAÑÍA DE FINANCIAMIENTO,23.78,18,25.03,22809444990,3929,0.58,18,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,cooperativa-financiera-de-antioquia,Cooperativa Financiera de Antioquia,Cooperativa Financiera de Antioquia,COOPERATIVAS DE CARÁCTER FINANCIERO,24.32,14.92,28.34,6252219190,579,0.16,19,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,banco-agrario,Banagrario,Banco Agrario,BC-ESTABLECIMIENTO BANCARIO,24.53,18.3,26.45,1183723500,60,0.03,20,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,crezcamos,Crezcamos,Crezcamos,CF-COMPAÑÍA DE FINANCIAMIENTO,25.28,23.5,26.59,1542876000,63,0.04,21,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,banco-union,Banco Unión,Banco Unión,BC-ESTABLECIMIENTO BANCARIO,25.29,20.98,28.17,339785946,30,0.01,22,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,financiera-juriscoop-cf,Financiera Juriscoop C.F.,Financiera Juriscoop CF,CF-COMPAÑÍA DE FINANCIAMIENTO,26.9,19.56,28.34,424674000,102,0.01,23,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,nequi,Nequi C.F.,Nequi,CF-COMPAÑÍA DE FINANCIAMIENTO,27.04,19.36,28.24,89156180198,10651,2.26,24,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,tuya,Tuya,Tuya,CF-COMPAÑÍA DE FINANCIAMIENTO,27.12,25,28.29,13213710000,1384,0.34,25,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,coltefinanciera,Coltefinanciera,Coltefinanciera,CF-COMPAÑÍA DE FINANCIAMIENTO,27.55,21.25,28.33,1648747862,1008,0.04,26,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,banco-mundo-mujer,Banco Mundo Mujer S.A.,Banco Mundo Mujer,BC-ESTABLECIMIENTO BANCARIO,28.02,21.34,28.59,35052940000,7056,0.89,27,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,banco-finandina,Finandina,Banco Finandina,BC-ESTABLECIMIENTO BANCARIO,28.17,23.14,28.32,5422295924,325,0.14,28,false,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,banco-santander,Banco Santander,Banco Santander,BC-ESTABLECIMIENTO BANCARIO,5,5,5,1007950000,22,0.03,,true,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,coopcentral,Coopcentral,Coopcentral,BC-ESTABLECIMIENTO BANCARIO,18.75,16.8,21,220500000,9,0.01,,true,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,la-hipotecaria,La Hipotecaria,La Hipotecaria,CF-COMPAÑÍA DE FINANCIAMIENTO,23.92,23,24,123856480,15,0,,true,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,banco-popular,Banco Popular,Banco Popular,BC-ESTABLECIMIENTO BANCARIO,25.09,25.01,25.23,128000000,5,0,,true,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,mibanco,Mibanco S.A.,Mibanco,BC-ESTABLECIMIENTO BANCARIO,28,28,28,4706158,1,0,,true,,22.28,2026-11-06,2026-11-27,2026-11-27
+libre-inversion,Libre inversión,banco-contactar,Banco Contactar,Banco Contactar,BC-ESTABLECIMIENTO BANCARIO,28.34,28.34,28.34,14734644,6,0,,true,,22.28,2026-11-06,2026-11-27,2026-11-27
+vehiculo,Vehículo,bancolombia,Bancolombia,Bancolombia,BC-ESTABLECIMIENTO BANCARIO,17.36,0.3,27.9,151701270425,1765,15.55,1,false,,20.43,2026-11-06,2026-11-27,2026-11-27
+vehiculo,Vehículo,banco-caja-social,Banco Caja Social S.A.,Banco Caja Social,BC-ESTABLECIMIENTO BANCARIO,19.34,16.35,23.87,28557829273,359,2.93,2,false,,20.43,2026-11-06,2026-11-27,2026-11-27
+vehiculo,Vehículo,banco-davivienda,Banco Davivienda,Banco Davivienda,BC-ESTABLECIMIENTO BANCARIO,19.42,14.84,28.32,49226831153,572,5.05,3,false,,20.43,2026-11-06,2026-11-27,2026-11-27
+vehiculo,Vehículo,banco-de-occidente,Banco de Occidente,Banco de Occidente,BC-ESTABLECIMIENTO BANCARIO,19.55,0.6,28.07,110586525244,1222,11.34,4,false,,20.43,2026-11-06,2026-11-27,2026-11-27
+vehiculo,Vehículo,banco-de-bogota,Banco de Bogotá,Banco de Bogotá,BC-ESTABLECIMIENTO BANCARIO,20.3,14.84,26.38,52991795015,694,5.43,5,false,,20.43,2026-11-06,2026-11-27,2026-11-27
+vehiculo,Vehículo,bancoomeva,Bancoomeva,Bancoomeva,BC-ESTABLECIMIENTO BANCARIO,20.36,15.53,26.82,6164651407,57,0.63,6,false,,20.43,2026-11-06,2026-11-27,2026-11-27
+vehiculo,Vehículo,banco-santander,Banco Santander,Banco Santander,BC-ESTABLECIMIENTO BANCARIO,20.39,0.24,28.34,199513777890,2861,20.46,7,false,,20.43,2026-11-06,2026-11-27,2026-11-27
+vehiculo,Vehículo,bbva-colombia,BBVA Colombia,BBVA Colombia,BC-ESTABLECIMIENTO BANCARIO,20.8,16.53,27.5,58661427718,793,6.01,8,false,,20.43,2026-11-06,2026-11-27,2026-11-27
+vehiculo,Vehículo,gm-financial,GM Financial Colombia S.A. Compañía De Financiamiento,GM Financial,CF-COMPAÑÍA DE FINANCIAMIENTO,22.06,17.32,28.31,67528700214,1080,6.92,9,false,,20.43,2026-11-06,2026-11-27,2026-11-27
+vehiculo,Vehículo,banco-finandina,Finandina,Banco Finandina,BC-ESTABLECIMIENTO BANCARIO,22.45,10.16,28.32,155019951448,2194,15.89,10,false,,20.43,2026-11-06,2026-11-27,2026-11-27
+vehiculo,Vehículo,rci-colombia,RCI Colombia S.A.,RCI Colombia,CF-COMPAÑÍA DE FINANCIAMIENTO,22.71,17.46,28.48,95266498866,1637,9.77,11,false,,20.43,2026-11-06,2026-11-27,2026-11-27
+vehiculo,Vehículo,banco-serfinanza,Banco Serfinanza S.A.,Banco Serfinanza,BC-ESTABLECIMIENTO BANCARIO,16.63,16.63,16.63,117000000,1,0.01,,true,,20.43,2026-11-06,2026-11-27,2026-11-27
+vehiculo,Vehículo,banco-agrario,Banagrario,Banco Agrario,BC-ESTABLECIMIENTO BANCARIO,22.4,22.4,22.4,20420000,2,0,,true,,20.43,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,banco-pichincha,Banco Pichincha S.A.,Banco Pichincha,BC-ESTABLECIMIENTO BANCARIO,15.37,14.26,18.72,83639618866,846,3.73,1,false,,18.48,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,av-villas,AV Villas,AV Villas,BC-ESTABLECIMIENTO BANCARIO,16.91,11.75,26.8,144683669720,1979,6.45,2,false,,18.48,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,cooperativa-financiera-jfk,JFK Cooperativa Financiera,Cooperativa Financiera JFK,COOPERATIVAS DE CARÁCTER FINANCIERO,17.21,15.25,23.87,11815270000,483,0.53,3,false,,18.48,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,banco-popular,Banco Popular,Banco Popular,BC-ESTABLECIMIENTO BANCARIO,17.48,14.71,23.73,361976951000,5422,16.15,4,false,,18.48,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,bbva-colombia,BBVA Colombia,BBVA Colombia,BC-ESTABLECIMIENTO BANCARIO,17.56,13,27.65,313866291442,4368,14,5,false,,18.48,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,banco-agrario,Banagrario,Banco Agrario,BC-ESTABLECIMIENTO BANCARIO,17.58,7.88,25.6,94391440094,2993,4.21,6,false,,18.48,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,confiar,Confiar,Confiar,COOPERATIVAS DE CARÁCTER FINANCIERO,17.97,15.3,21.75,17434654147,662,0.78,7,false,,18.48,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,cotrafa,Cotrafa,Cotrafa,COOPERATIVAS DE CARÁCTER FINANCIERO,18.18,15.25,21.99,12332394651,1059,0.55,8,false,,18.48,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,banco-caja-social,Banco Caja Social S.A.,Banco Caja Social,BC-ESTABLECIMIENTO BANCARIO,18.25,14.79,28.05,129531911269,3746,5.78,9,false,,18.48,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,iris-cf,IRIS C.F.,IRIS CF,CF-COMPAÑÍA DE FINANCIAMIENTO,18.57,17.84,18.84,12471893203,436,0.56,10,false,,18.48,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,banco-de-bogota,Banco de Bogotá,Banco de Bogotá,BC-ESTABLECIMIENTO BANCARIO,18.79,11.88,28.02,173801404523,3292,7.75,11,false,,18.48,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,banco-de-occidente,Banco de Occidente,Banco de Occidente,BC-ESTABLECIMIENTO BANCARIO,18.89,3.76,28.19,138052562439,2695,6.16,12,false,,18.48,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,banco-gnb-sudameris,Banco GNB Sudameris,Banco GNB Sudameris,BC-ESTABLECIMIENTO BANCARIO,19.51,10.82,26.82,181322736848,3931,8.09,13,false,,18.48,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,bancolombia,Bancolombia,Bancolombia,BC-ESTABLECIMIENTO BANCARIO,19.78,10,28.32,154257433952,6038,6.88,14,false,,18.48,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,banco-davivienda,Banco Davivienda,Banco Davivienda,BC-ESTABLECIMIENTO BANCARIO,19.87,15.66,28.32,216316522945,6946,9.65,15,false,,18.48,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,banco-union,Banco Unión,Banco Unión,BC-ESTABLECIMIENTO BANCARIO,19.98,18.16,23.73,8075274725,211,0.36,16,false,,18.48,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,bancien,Bancien,Bancien,BC-ESTABLECIMIENTO BANCARIO,20,12.68,26.82,93177438640,3285,4.16,17,false,,18.48,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,la-hipotecaria,La Hipotecaria,La Hipotecaria,CF-COMPAÑÍA DE FINANCIAMIENTO,20.5,19.5,21,3144248691,69,0.14,18,false,,18.48,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,coltefinanciera,Coltefinanciera,Coltefinanciera,CF-COMPAÑÍA DE FINANCIAMIENTO,20.65,19,26.38,5130467345,158,0.23,19,false,,18.48,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,koa-compania-de-financiamiento,KOA Compañia de Financiamiento,KOA Compañia de Financiamiento,CF-COMPAÑÍA DE FINANCIAMIENTO,21.02,18.86,23.87,36602162694,1636,1.63,20,false,,18.48,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,banco-serfinanza,Banco Serfinanza S.A.,Banco Serfinanza,BC-ESTABLECIMIENTO BANCARIO,22.52,18.02,28.32,9543760103,423,0.43,21,false,,18.48,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,financiera-juriscoop-cf,Financiera Juriscoop C.F.,Financiera Juriscoop CF,CF-COMPAÑÍA DE FINANCIAMIENTO,22.88,15.39,28.34,26032858212,892,1.16,22,false,,18.48,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,banco-finandina,Finandina,Banco Finandina,BC-ESTABLECIMIENTO BANCARIO,23.64,19.42,28.32,13015795988,457,0.58,23,false,,18.48,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,coopcentral,Coopcentral,Coopcentral,BC-ESTABLECIMIENTO BANCARIO,14.61,13,17,512500000,15,0.02,,true,,18.48,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,bancoomeva,Bancoomeva,Bancoomeva,BC-ESTABLECIMIENTO BANCARIO,17.91,10.69,27.42,448628410,14,0.02,,true,,18.48,2026-11-06,2026-11-27,2026-11-27
+libranza,Libranza,cooperativa-financiera-de-antioquia,Cooperativa Financiera de Antioquia,Cooperativa Financiera de Antioquia,COOPERATIVAS DE CARÁCTER FINANCIERO,23.56,18.05,28.34,370400000,24,0.02,,true,,18.48,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,coopcentral,Coopcentral,Coopcentral,BC-ESTABLECIMIENTO BANCARIO,20.05,20.05,20.05,1366747712,4862,0.01,1,false,,25.96,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,bancoomeva,Bancoomeva,Bancoomeva,BC-ESTABLECIMIENTO BANCARIO,23.07,5.71,28.27,38270736548,131398,0.38,2,false,,25.96,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,banco-agrario,Banagrario,Banco Agrario,BC-ESTABLECIMIENTO BANCARIO,23.78,5.16,27.87,20001814928,45593,0.2,3,false,,25.96,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,banco-davivienda,Banco Davivienda,Banco Davivienda,BC-ESTABLECIMIENTO BANCARIO,23.78,5.01,28.48,3121612706394,14718157,31.23,4,false,,25.96,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,tuya,Tuya,Tuya,CF-COMPAÑÍA DE FINANCIAMIENTO,25.59,5.01,28.29,480099986945,1703738,4.8,5,false,,25.96,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,av-villas,AV Villas,AV Villas,BC-ESTABLECIMIENTO BANCARIO,25.75,13.76,28.33,139198919058,214051,1.39,6,false,,25.96,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,banco-gnb-sudameris,Banco GNB Sudameris,Banco GNB Sudameris,BC-ESTABLECIMIENTO BANCARIO,26.14,24.02,27.12,18644725933,88090,0.19,7,false,,25.96,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,banco-de-bogota,Banco de Bogotá,Banco de Bogotá,BC-ESTABLECIMIENTO BANCARIO,26.16,5.04,28.34,730278677058,1573117,7.3,8,false,,25.96,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,banco-de-occidente,Banco de Occidente,Banco de Occidente,BC-ESTABLECIMIENTO BANCARIO,26.22,9.77,28.44,301029277853,1430752,3.01,9,false,,25.96,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,lulo-bank,Lulo Bank,Lulo Bank,BC-ESTABLECIMIENTO BANCARIO,26.4,5.13,28.29,18845038663,69222,0.19,10,false,,25.96,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,banco-popular,Banco Popular,Banco Popular,BC-ESTABLECIMIENTO BANCARIO,26.47,5.33,28.34,58194802489,106757,0.58,11,false,,25.96,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,cooperativa-financiera-jfk,JFK Cooperativa Financiera,Cooperativa Financiera JFK,COOPERATIVAS DE CARÁCTER FINANCIERO,26.52,26.52,26.52,2345548902,16277,0.02,12,false,,25.96,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,banco-union,Banco Unión,Banco Unión,BC-ESTABLECIMIENTO BANCARIO,26.67,26.67,26.67,803699920,2517,0.01,13,false,,25.96,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,nu-colombia,Nu Colombia C.F.,Nu Colombia,CF-COMPAÑÍA DE FINANCIAMIENTO,27.04,5.01,28.34,1821203130241,14159751,18.22,14,false,,25.96,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,bbva-colombia,BBVA Colombia,BBVA Colombia,BC-ESTABLECIMIENTO BANCARIO,27.06,5.07,28.33,804300055098,1855848,8.05,15,false,,25.96,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,banco-serfinanza,Banco Serfinanza S.A.,Banco Serfinanza,BC-ESTABLECIMIENTO BANCARIO,27.25,12.55,28.28,130350446028,535341,1.3,16,false,,25.96,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,financiera-juriscoop-cf,Financiera Juriscoop C.F.,Financiera Juriscoop CF,CF-COMPAÑÍA DE FINANCIAMIENTO,27.38,26.08,28.48,1970686375,5708,0.02,17,false,,25.96,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,banco-falabella,Banco Falabella S.A.,Banco Falabella,BC-ESTABLECIMIENTO BANCARIO,27.49,5.54,28.58,618772169760,1234801,6.19,18,false,,25.96,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,banco-caja-social,Banco Caja Social S.A.,Banco Caja Social,BC-ESTABLECIMIENTO BANCARIO,27.56,17.99,28.02,94373739839,550054,0.94,19,false,,25.96,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,bancolombia,Bancolombia,Bancolombia,BC-ESTABLECIMIENTO BANCARIO,27.69,5.01,28.33,1557188214291,3163534,15.58,20,false,,25.96,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,bancien,Bancien,Bancien,BC-ESTABLECIMIENTO BANCARIO,27.7,5.31,28.59,1260362940,7471,0.01,21,false,,25.96,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,confiar,Confiar,Confiar,COOPERATIVAS DE CARÁCTER FINANCIERO,27.78,17.32,27.87,3615956987,8761,0.04,22,false,,25.96,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,banco-w,Banco W S.A.,Banco W,BC-ESTABLECIMIENTO BANCARIO,27.83,27.83,27.83,1637417496,9988,0.02,23,false,,25.96,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,banco-finandina,Finandina,Banco Finandina,BC-ESTABLECIMIENTO BANCARIO,27.86,12.68,28.59,30511579793,133203,0.31,24,false,,25.96,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,coltefinanciera,Coltefinanciera,Coltefinanciera,CF-COMPAÑÍA DE FINANCIAMIENTO,28.18,28.17,28.48,888659889,1804,0.01,25,false,,25.96,2026-11-06,2026-11-27,2026-11-27
+tarjeta,Tarjeta de crédito,itau,Itaú,Itaú,BC-ESTABLECIMIENTO BANCARIO,28.31,28.3,28.55,337501090,305,0,26,false,,25.96,2026-11-06,2026-11-27,2026-11-27

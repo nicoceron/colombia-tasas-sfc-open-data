@@ -1,0 +1,44 @@
+slug,entity,entity_clean,entity_type,retail_office_rate_ea,treasury_rate_ea,rate_30d_ea,rate_60d_ea,rate_90d_ea,rate_120d_ea,rate_180d_ea,rate_360d_ea,rate_over_360d_ea,retail_volume_cop,treasury_volume_cop,fogafin,fecha_corte
+bancolombia,Bancolombia,Bancolombia,Banco,10.29,13.68,9.76,9.82,10.44,10.75,10.99,13.49,13.69,560338695250,613009996570,true,2026-12-01
+mibanco,Mibanco S.A.,Mibanco,Banco,12.46,13.36,,,11.93,12.52,12.66,13.4,12.95,13934481570,10854917530,true,2026-12-01
+tuya,Tuya,Tuya,Compañía de Financiamiento,,13.06,,,12.1,12.53,12.78,13.34,13.16,0,29456061190,true,2026-12-01
+koa-cf,KOA CF,KOA CF,Compañía de Financiamiento,13.09,,,,11.07,11.2,12.34,13.32,13.44,3312817240,0,true,2026-12-01
+banco-pichincha,Banco Pichincha S.A.,Banco Pichincha,Banco,12.65,,,,8,7.71,11.68,13.22,11.72,13275666630,0,true,2026-12-01
+banco-contactar,BANCO CONTACTAR S.A.,Banco Contactar,Banco,12.47,,,,10.91,11.01,12.75,13.15,13.2,3662754120,0,true,2026-12-01
+credifamilia,Credifamilia,Credifamilia,Compañía de Financiamiento,12.09,,,,9,10,12.13,13.09,,402367480,0,true,2026-12-01
+lulo-bank,Lulo Bank S.A.,Lulo Bank,Banco,12.17,,,,11,11.5,12,13,13.1,4049382860,0,true,2026-12-01
+la-hipotecaria,La Hipotecaria,La Hipotecaria,Compañía de Financiamiento,,13.01,,,,,12.75,13,,0,6004374800,true,2026-12-01
+banco-credifinanciera,Banco Credifinanciera S.A.,Banco Credifinanciera,Banco,12.59,,,,11.84,11.78,12.2,12.97,13.16,9649159190,0,true,2026-12-01
+banco-w,Banco W S.A.,Banco W,Banco,12.47,,,9.74,11.31,11.59,12.14,12.97,12.9,5845836370,0,true,2026-12-01
+banco-itau,Itaú; Banco Itaú.,Banco Itaú,Banco,11.4,,,,10.98,12.19,11.56,12.9,,24412091790,0,true,2026-12-01
+bancamia,Bancamía S.A.,Bancamía,Banco,11.99,13.05,0.8,0.8,10.65,11.11,12.27,12.88,12.77,4659091270,2500000000,true,2026-12-01
+iris-cf,IRIS CF.,Iris CF,Compañía de Financiamiento,12.07,12.65,,6,10.6,10.97,11.6,12.8,12.95,2210149710,1000000,true,2026-12-01
+banco-union,"BANCO UNIÓN S.A. (en adelante el ""Banco"" o la ""Sociedad"")",Banco Unión,Banco,12.33,,,,11.03,9.13,10.09,12.79,13.11,8021664840,0,true,2026-12-01
+banco-gnb-sudameris,Banco GNB Sudameris,Banco GNB Sudameris,Banco,11.53,,8.27,8.7,11.2,11.09,11.65,12.71,12.37,59189762000,0,true,2026-12-01
+banco-mundo-mujer,Banco Mundo Mujer S.A.,Banco Mundo Mujer,Banco,10.76,13.16,4.65,6.27,9.98,10.37,10.75,12.63,11.74,9178002500,3000000000,true,2026-12-01
+crezcamos,Crezcamos,Crezcamos,Compañía de Financiamiento,7.6,12.8,0.65,1.55,9.87,9.99,12.04,12.55,12.74,624878520,64000000,true,2026-12-01
+bbva-colombia,BBVA Colombia,BBVA Colombia,Banco,11.69,,4.24,10.5,11.36,11.71,11.75,12.37,12.6,120763965080,0,true,2026-12-01
+banco-santander,Banco Santander,Banco Santander,Banco,11.3,,,,10.02,,11,12.3,12.5,2058456530,0,true,2026-12-01
+banco-serfinanza,Banco Serfinanza S.A.,Banco Serfinanza,Banco,11.4,12.8,,5.25,11.2,11.1,12.23,12.23,12.85,2521336690,1500000000,true,2026-12-01
+banco-de-bogota,Banco de Bogotá S.A.,Banco de Bogotá,Banco,11.06,13.39,10.42,9.94,11.23,10.45,11.2,12.21,13.26,73723450000,37600000000,true,2026-12-01
+banco-de-occidente,Banco de Occidente,Banco de Occidente,Banco,11.73,,3.95,8.74,11.76,11.58,11.59,12.12,13.3,30426715760,0,true,2026-12-01
+financiera-juriscoop-cf,Financiera Juriscoop C.F.,Financiera Juriscoop CF,Compañía de Financiamiento,10.94,,,,9.23,10.96,8.74,11.9,10.88,5074629570,0,true,2026-12-01
+banco-falabella,Banco Falabella S.A.,Banco Falabella,Banco,10.96,,,,11.01,10.41,11.16,11.88,11.54,11808834170,0,true,2026-12-01
+banco-finandina,Finandina Bic o Banco Finandina Bic o Finandina.,Banco Finandina,Banco,11.43,,,,11.42,12.14,11.09,11.78,,5915042670,0,true,2026-12-01
+banco-popular,Banco Popular,Banco Popular,Banco,11.1,,7.64,10.09,11.21,10.35,10.93,11.65,12.52,54409582640,0,true,2026-12-01
+bancoomeva,Bancoomeva,Bancoomeva,Banco,10.29,,,,9.77,10.25,10.53,11.47,12.4,7698613910,0,true,2026-12-01
+banco-davivienda,Banco Davivienda,Banco Davivienda,Banco,10.5,12.85,9.62,7.12,10.36,10.79,11.23,11.31,11.65,296265391710,8372708000,true,2026-12-01
+nu-colombia,NU COLOMBIA COMPAÑÍA DE FINANCIAMIENTO S.A.,Nu Colombia,Compañía de Financiamiento,10.61,,,9.45,9.9,10,10.6,11.1,11.89,37308305960,0,true,2026-12-01
+coltefinanciera,Coltefinanciera,Coltefinanciera,Compañía de Financiamiento,12.24,,5.07,7.96,11.54,11.01,11.55,11.07,13.45,17719579000,0,true,2026-12-01
+cooperativa-financiera-jfk,Cooperativa Financiera JFK,Cooperativa Financiera JFK,Cooperativa Financiera,9.67,,4.47,6.77,10.33,9.65,10.13,11.04,9.44,9936894160,0,false,2026-12-01
+banco-caja-social,Banco Caja Social S.A.,Banco Caja Social,Banco,9.04,13.16,1.01,0.69,8.06,9.01,8.75,10.64,12.68,57637095070,4800000000,true,2026-12-01
+banco-agrario,BANCO AGRARIO DE COLOMBIA o BANAGRARIO.,Banco Agrario,Banco,9.66,,,1.5,9.67,9.69,9.94,10.23,10.23,12675782000,0,true,2026-12-01
+cooperativa-financiera-de-antioquia,Cooperativa Financiera de Antioquia,Cooperativa Financiera de Antioquia,Cooperativa Financiera,9.69,,,,8.06,7.95,11.18,9.62,,2295118000,0,false,2026-12-01
+cotrafa,Cotrafa,Cotrafa,Cooperativa Financiera,8.56,,,0.5,7.72,8.01,7.93,9.6,9.31,2360956000,0,false,2026-12-01
+confiar,Confiar,Confiar,Cooperativa Financiera,9.61,,5.36,5.74,11.06,8.25,8.69,9.25,,5033819150,0,false,2026-12-01
+av-villas,AV Villas,AV Villas,Banco,9.22,12.68,,,11.66,8.39,9.98,6.58,12.36,39044171000,34000000000,true,2026-12-01
+bold-cf,"Bold C.F."", ""Bold CF S.A."", o ""Bold. CF",Bold CF,Compañía de Financiamiento,11.65,,10,,10.75,,11.25,,12.5,2590250010,0,true,2026-12-01
+plata-cf,"PLATA, PLATA CF.",Plata CF,Compañía de Financiamiento,10.19,,,8.5,10,,11,,11.5,58844000,0,true,2026-12-01
+coopcentral,Coopcentral,Coopcentral,Banco,6.48,,5.47,,7.5,,6.89,,,13437000,0,true,2026-12-01
+banco-btg-pactual-colombia,Banco BTG Pactual Colombia S.A.,Banco BTG Pactual Colombia,Banco,,13.06,,,11.1,,,,13.16,0,6300000000,true,2026-12-01
+financiera-de-desarrollo-nacional,Financiera De Desarrollo Nacional S.A.,Financiera de Desarrollo Nacional,Entidad vigilada SFC,,12.43,,,12.43,,,,,0,87000000000,true,2026-12-01
