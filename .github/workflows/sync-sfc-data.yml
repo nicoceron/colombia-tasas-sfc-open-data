@@ -1,0 +1,31 @@
+name: Daily SFC Open-Data Sync
+
+on:
+  schedule:
+    - cron: "45 12 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Fetch latest Virmont SFC open dataset
+        run: node sync.mjs
+      - name: Commit & push updates if changed
+        run: |
+          if git diff --quiet; then
+            echo "No data changes today."
+            exit 0
+          fi
+          git config user.name "virmont-bot"
+          git config user.email "bot@dimatte.com"
+          git add datos.json *.csv
+          git commit -m "data: sync SFC open dataset ($(date -u +%Y-%m-%d))"
+          git push

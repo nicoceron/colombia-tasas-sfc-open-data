@@ -1,12 +1,12 @@
-slug,entity,entity_clean,entity_type,retail_office_rate_ea,treasury_rate_ea,gap_bps,cop_lost_50m_360d,retail_volume_cop,treasury_volume_cop,fogafin,fecha_corte
-crezcamos,Crezcamos,Crezcamos,Compañía de Financiamiento,7.6,12.8,520,2560977,624878520,64000000,true,2026-12-01
-banco-caja-social,Banco Caja Social S.A.,Banco Caja Social,Banco,9.04,13.16,412,2028855,57637095070,4800000000,true,2026-12-01
-av-villas,AV Villas,AV Villas,Banco,9.22,12.68,346,1703875,39044171000,34000000000,true,2026-12-01
-bancolombia,Bancolombia,Bancolombia,Banco,10.29,13.68,339,1669191,560338695250,613009996570,true,2026-12-01
-banco-mundo-mujer,Banco Mundo Mujer S.A.,Banco Mundo Mujer,Banco,10.76,13.16,240,1181732,9178002500,3000000000,true,2026-12-01
-banco-davivienda,Banco Davivienda,Banco Davivienda,Banco,10.5,12.85,235,1157153,296265391710,8372708000,true,2026-12-01
-banco-de-bogota,Banco de Bogotá S.A.,Banco de Bogotá,Banco,11.06,13.39,233,1147227,73723450000,37600000000,true,2026-12-01
-banco-serfinanza,Banco Serfinanza S.A.,Banco Serfinanza,Banco,11.4,12.8,140,689332,2521336690,1500000000,true,2026-12-01
-bancamia,Bancamía S.A.,Bancamía,Banco,11.99,13.05,106,521896,4659091270,2500000000,true,2026-12-01
-mibanco,Mibanco S.A.,Mibanco,Banco,12.46,13.36,90,443098,13934481570,10854917530,true,2026-12-01
-iris-cf,IRIS CF.,Iris CF,Compañía de Financiamiento,12.07,12.65,58,285571,2210149710,1000000,true,2026-12-01
+slug,entity,retail_office_ea_pct,treasury_ea_pct,gap_bps,cop_lost_on_50m_360d,fogafin,fecha_corte
+crezcamos,Crezcamos,7.6,12.8,520,2560977,true,2026-12-01
+banco-caja-social,Banco Caja Social,9.04,13.16,412,2028855,true,2026-12-01
+av-villas,AV Villas,9.22,12.68,346,1703875,true,2026-12-01
+bancolombia,Bancolombia,10.29,13.68,339,1669191,true,2026-12-01
+banco-mundo-mujer,Banco Mundo Mujer,10.76,13.16,240,1181732,true,2026-12-01
+banco-davivienda,Banco Davivienda,10.5,12.85,235,1157153,true,2026-12-01
+banco-de-bogota,Banco de Bogotá,11.06,13.39,233,1147227,true,2026-12-01
+banco-serfinanza,Banco Serfinanza,11.4,12.8,140,689332,true,2026-12-01
+bancamia,Bancamía,11.99,13.05,106,521896,true,2026-12-01
+mibanco,Mibanco,12.46,13.36,90,443098,true,2026-12-01
+iris-cf,Iris CF,12.07,12.65,58,285571,true,2026-12-01
