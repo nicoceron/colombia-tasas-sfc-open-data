@@ -1,12 +1,13 @@
 slug,entity,retail_office_ea_pct,treasury_ea_pct,gap_bps,cop_lost_on_50m_360d,fogafin,fecha_corte
-crezcamos,Crezcamos,7.6,12.8,520,2560977,true,2026-12-01
-banco-caja-social,Banco Caja Social,9.04,13.16,412,2028855,true,2026-12-01
-av-villas,AV Villas,9.22,12.68,346,1703875,true,2026-12-01
-bancolombia,Bancolombia,10.29,13.68,339,1669191,true,2026-12-01
-banco-mundo-mujer,Banco Mundo Mujer,10.76,13.16,240,1181732,true,2026-12-01
-banco-davivienda,Banco Davivienda,10.5,12.85,235,1157153,true,2026-12-01
-banco-de-bogota,Banco de Bogotá,11.06,13.39,233,1147227,true,2026-12-01
-banco-serfinanza,Banco Serfinanza,11.4,12.8,140,689332,true,2026-12-01
-bancamia,Bancamía,11.99,13.05,106,521896,true,2026-12-01
-mibanco,Mibanco,12.46,13.36,90,443098,true,2026-12-01
-iris-cf,Iris CF,12.07,12.65,58,285571,true,2026-12-01
+bancolombia,Bancolombia,10.3,13.77,347,1708572,true,2026-12-04
+av-villas,AV Villas,10.27,12.77,250,1231037,true,2026-12-04
+banco-mundo-mujer,Banco Mundo Mujer,11.03,13.2,217,1068462,true,2026-12-04
+crezcamos,Crezcamos,10.41,12.5,209,1029155,true,2026-12-04
+banco-davivienda,Banco Davivienda,10.51,12.48,197,970060,true,2026-12-04
+banco-falabella,Banco Falabella,11.08,12.88,180,886297,true,2026-12-04
+banco-de-bogota,Banco de Bogotá,11.72,13.34,162,797613,true,2026-12-04
+bbva-colombia,BBVA Colombia,11.54,13.16,162,797631,true,2026-12-04
+financiera-juriscoop-cf,Financiera Juriscoop CF,11.27,12.7,143,704113,true,2026-12-04
+bancamia,Bancamía,12.02,12.97,95,467738,true,2026-12-04
+mibanco,Mibanco,12.7,12.42,-28,-137859,true,2026-12-04
+banco-finandina,Banco Finandina,11.52,1,-1052,-5183661,true,2026-12-04
