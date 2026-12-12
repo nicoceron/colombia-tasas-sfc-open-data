@@ -1,8 +1,8 @@
 slug,name,entity,rate_ea_max_pct,sfc_avg_ea_pct,gap_vs_sfc_bps,cop_extra_10m_year,fogafin,fecha_corte
-,Cuenta Pibank,Banco Pichincha,11,1.26,,,,2026-12-04
-,Cuenta Ualá / Ualá+,Ualá Compañía de Financiamiento,10.5,1.26,,,,2026-12-04
-,RappiCuenta + Bóvedas,RappiPay,10,1.26,,,,2026-12-04
-,Lulo Cuenta + Bolsillos,Lulo Bank,10,1.26,,,,2026-12-04
-,Cuenta Nu (Cajitas),Nu. Colombia Compañía de Financiamiento,9.35,1.26,,,,2026-12-04
-,Cuenta Bold (Bolsillos),Bold CF,8.5,1.26,,,,2026-12-04
-,Cuenta de Ahorros Tradicional (referencia),Bancolombia,0.25,1.26,,,,2026-12-04
+,Cuenta Pibank,Banco Pichincha,11,1.3,,,,2026-12-09
+,Cuenta Ualá / Ualá+,Ualá Compañía de Financiamiento,10.5,1.3,,,,2026-12-09
+,RappiCuenta + Bóvedas,RappiPay,10,1.3,,,,2026-12-09
+,Lulo Cuenta + Bolsillos,Lulo Bank,10,1.3,,,,2026-12-09
+,Cuenta Nu (Cajitas),Nu. Colombia Compañía de Financiamiento,9.35,1.3,,,,2026-12-09
+,Cuenta Bold (Bolsillos),Bold CF,8.5,1.3,,,,2026-12-09
+,Cuenta de Ahorros Tradicional (referencia),Bancolombia,0.25,1.3,,,,2026-12-09
