@@ -4,15 +4,15 @@
   "url": "https://virmont.co/indice-brecha-bancaria/",
   "dataUrl": "https://virmont.co/indice-brecha-bancaria/datos.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "generatedAt": "2026-12-12T06:05:02.695Z",
-  "fechaCorte": "2026-12-12",
+  "generatedAt": "2026-12-15T10:20:27.542Z",
+  "fechaCorte": "2026-12-15",
   "cutoffs": {
     "cdts": "2026-12-09",
     "savings": "2026-12-09",
-    "credit": "2026-11-27",
+    "credit": "2026-12-04",
     "usura": "2026-12-01",
-    "afp": "2026-12-09",
-    "trm": "2026-12-12"
+    "afp": "2026-12-10",
+    "trm": "2026-12-15"
   },
   "sources": [
     {
@@ -20,7 +20,7 @@
       "name": "Tasa de Cambio Representativa del Mercado (TRM)",
       "authority": "Superintendencia Financiera de Colombia",
       "url": "https://www.datos.gov.co/Econom-a-y-Finanzas/Tasa-de-Cambio-Representativa-del-Mercado-TRM/32sa-8pi3",
-      "fechaCorte": "2026-12-12",
+      "fechaCorte": "2026-12-15",
       "rowCount": 120
     },
     {
@@ -44,16 +44,16 @@
       "name": "Tasas de interés activas por tipo de crédito (Últimos dos meses)",
       "authority": "Superintendencia Financiera de Colombia",
       "url": "https://www.datos.gov.co/Econom-a-y-Finanzas/Tasas-de-inter-s-activas-por-tipo-de-cr-dito-ltimo/qzsc-9esp",
-      "fechaCorte": "2026-11-27",
-      "rowCount": 1167
+      "fechaCorte": "2026-12-04",
+      "rowCount": 1296
     },
     {
       "id": "uawh-cjvi",
       "name": "Valor de unidad de los Fondos de Pensiones Obligatorias y Cesantías",
       "authority": "Superintendencia Financiera de Colombia",
       "url": "https://www.datos.gov.co/Econom-a-y-Finanzas/Fondo-de-Pensiones-Obligatorias-y-Cesant-as-C-P-L-P/uawh-cjvi",
-      "fechaCorte": "2026-12-09",
-      "rowCount": 99858
+      "fechaCorte": "2026-12-10",
+      "rowCount": 99913
     }
   ],
   "headlineMetrics": {
@@ -66,19 +66,19 @@
     "savingsTopAccountName": "Cuenta Pibank",
     "savingsTopRateEa": 11,
     "savingsSfcAvgRateEa": 1.3,
-    "libreInversionSpreadBps": 977,
-    "libreInversionCopSaved30m": 4474770,
-    "hipotecarioNoVisSpreadBps": 333,
-    "hipotecarioNoVisCopSaved200m": 70233147,
-    "tarjetaSpreadBps": 826,
-    "tarjetaCopSaved5m": 195527,
-    "afpMaxSpreadBps": 156,
+    "libreInversionSpreadBps": 997,
+    "libreInversionCopSaved30m": 4566494,
+    "hipotecarioNoVisSpreadBps": 336,
+    "hipotecarioNoVisCopSaved200m": 70868975,
+    "tarjetaSpreadBps": 842,
+    "tarjetaCopSaved5m": 199234,
+    "afpMaxSpreadBps": 146,
     "afpMaxSpreadFund": "Fondo moderado",
-    "afpMaxCopDiff10m5y": 1041388,
+    "afpMaxCopDiff10m5y": 968108,
     "usuraConsumoEa": 29.27,
     "usuraResolucion": "1908",
-    "trmCurrent": 3507.07,
-    "trmDate": "2026-12-12"
+    "trmCurrent": 3502.5,
+    "trmDate": "2026-12-15"
   },
   "cdtDeskGap": {
     "fechaCorte": "2026-12-09",
@@ -460,198 +460,198 @@
       "label": "Crédito de libre inversión",
       "short": "Libre inversión",
       "path": "/credito/libre-inversion/",
-      "windowStart": "2026-11-06",
-      "windowEnd": "2026-11-27",
+      "windowStart": "2026-11-13",
+      "windowEnd": "2026-12-04",
       "windowWeeks": 4,
-      "rankedLendersCount": 28,
-      "marketRateEa": 22.28,
+      "rankedLendersCount": 27,
+      "marketRateEa": 22.19,
       "usuraCeilingEa": 29.27,
       "cheapest": {
         "slug": "confiar",
         "name": "Confiar",
-        "rateEa": 18.4,
-        "loans": 1197,
-        "disbursedCop": 15089223435
+        "rateEa": 18.27,
+        "loans": 1296,
+        "disbursedCop": 16285888223
       },
       "priciest": {
         "slug": "banco-finandina",
         "name": "Banco Finandina",
-        "rateEa": 28.17,
-        "loans": 325,
-        "disbursedCop": 5422295924
+        "rateEa": 28.24,
+        "loans": 350,
+        "disbursedCop": 5883957880
       },
-      "spreadBps": 977,
+      "spreadBps": 997,
       "referencePrincipalCop": 30000000,
       "referenceMonths": 36,
       "referenceLabel": "$30M a 36 meses",
-      "monthlyDiffCop": 124299,
-      "copSavedCheapestVsPriciest": 4474770,
-      "copSavedCheapestVsMarket": 1783112
+      "monthlyDiffCop": 126847,
+      "copSavedCheapestVsPriciest": 4566494,
+      "copSavedCheapestVsMarket": 1801693
     },
     {
       "key": "libranza",
       "label": "Crédito de libranza",
       "short": "Libranza",
       "path": "/credito/libranza/",
-      "windowStart": "2026-11-06",
-      "windowEnd": "2026-11-27",
+      "windowStart": "2026-11-13",
+      "windowEnd": "2026-12-04",
       "windowWeeks": 4,
       "rankedLendersCount": 23,
-      "marketRateEa": 18.48,
+      "marketRateEa": 18.53,
       "usuraCeilingEa": 29.27,
       "cheapest": {
         "slug": "banco-pichincha",
         "name": "Banco Pichincha",
-        "rateEa": 15.37,
-        "loans": 846,
-        "disbursedCop": 83639618866
+        "rateEa": 15.42,
+        "loans": 1189,
+        "disbursedCop": 114290507413
       },
       "priciest": {
-        "slug": "banco-finandina",
-        "name": "Banco Finandina",
-        "rateEa": 23.64,
-        "loans": 457,
-        "disbursedCop": 13015795988
+        "slug": "banco-serfinanza",
+        "name": "Banco Serfinanza",
+        "rateEa": 24.64,
+        "loans": 1182,
+        "disbursedCop": 20838841346
       },
-      "spreadBps": 827,
+      "spreadBps": 922,
       "referencePrincipalCop": 30000000,
       "referenceMonths": 48,
       "referenceLabel": "$30M a 48 meses",
-      "monthlyDiffCop": 110017,
-      "copSavedCheapestVsPriciest": 5280798,
-      "copSavedCheapestVsMarket": 1981936
+      "monthlyDiffCop": 122690,
+      "copSavedCheapestVsPriciest": 5889118,
+      "copSavedCheapestVsMarket": 1982039
     },
     {
       "key": "vehiculo",
       "label": "Crédito de vehículo",
       "short": "Vehículo",
       "path": "/credito/vehiculo/",
-      "windowStart": "2026-11-06",
-      "windowEnd": "2026-11-27",
+      "windowStart": "2026-11-13",
+      "windowEnd": "2026-12-04",
       "windowWeeks": 4,
       "rankedLendersCount": 11,
-      "marketRateEa": 20.43,
+      "marketRateEa": 19.95,
       "usuraCeilingEa": 29.27,
       "cheapest": {
         "slug": "bancolombia",
         "name": "Bancolombia",
-        "rateEa": 17.36,
-        "loans": 1765,
-        "disbursedCop": 151701270425
+        "rateEa": 16.33,
+        "loans": 2186,
+        "disbursedCop": 188483765609
       },
       "priciest": {
-        "slug": "rci-colombia",
-        "name": "RCI Colombia",
-        "rateEa": 22.71,
-        "loans": 1637,
-        "disbursedCop": 95266498866
+        "slug": "banco-finandina",
+        "name": "Banco Finandina",
+        "rateEa": 22.13,
+        "loans": 3129,
+        "disbursedCop": 229087234430
       },
-      "spreadBps": 535,
+      "spreadBps": 580,
       "referencePrincipalCop": 60000000,
       "referenceMonths": 60,
       "referenceLabel": "$60M a 60 meses",
-      "monthlyDiffCop": 148357,
-      "copSavedCheapestVsPriciest": 8901427,
-      "copSavedCheapestVsMarket": 5096206
+      "monthlyDiffCop": 160556,
+      "copSavedCheapestVsPriciest": 9633359,
+      "copSavedCheapestVsMarket": 5998496
     },
     {
       "key": "vivienda-vis",
       "label": "Crédito hipotecario VIS",
       "short": "Vivienda VIS",
       "path": "/credito/hipotecario/",
-      "windowStart": "2026-11-06",
-      "windowEnd": "2026-11-27",
+      "windowStart": "2026-11-13",
+      "windowEnd": "2026-12-04",
       "windowWeeks": 4,
       "rankedLendersCount": 10,
-      "marketRateEa": 14.26,
+      "marketRateEa": 14.28,
       "usuraCeilingEa": null,
       "cheapest": {
         "slug": "fondo-nacional-del-ahorro",
         "name": "Fondo Nacional del Ahorro",
         "rateEa": 11.54,
-        "loans": 581,
-        "disbursedCop": 67207014509
+        "loans": 679,
+        "disbursedCop": 79559006279
       },
       "priciest": {
         "slug": "bancolombia",
         "name": "Bancolombia",
-        "rateEa": 15.2,
-        "loans": 961,
-        "disbursedCop": 125118148301
+        "rateEa": 15.21,
+        "loans": 1177,
+        "disbursedCop": 155859816539
       },
-      "spreadBps": 366,
+      "spreadBps": 367,
       "referencePrincipalCop": 200000000,
       "referenceMonths": 180,
       "referenceLabel": "$200M a 15 años",
-      "monthlyDiffCop": 425387,
-      "copSavedCheapestVsPriciest": 76569670,
-      "copSavedCheapestVsMarket": 56598365
+      "monthlyDiffCop": 426573,
+      "copSavedCheapestVsPriciest": 76783113,
+      "copSavedCheapestVsMarket": 57021309
     },
     {
       "key": "vivienda-novis",
       "label": "Crédito hipotecario No VIS",
       "short": "Vivienda No VIS",
       "path": "/credito/hipotecario/",
-      "windowStart": "2026-11-06",
-      "windowEnd": "2026-11-27",
+      "windowStart": "2026-11-13",
+      "windowEnd": "2026-12-04",
       "windowWeeks": 4,
       "rankedLendersCount": 9,
-      "marketRateEa": 15.33,
+      "marketRateEa": 15.3,
       "usuraCeilingEa": null,
       "cheapest": {
         "slug": "fondo-nacional-del-ahorro",
         "name": "Fondo Nacional del Ahorro",
-        "rateEa": 12.41,
-        "loans": 138,
-        "disbursedCop": 34898779070
+        "rateEa": 12.4,
+        "loans": 164,
+        "disbursedCop": 40954053060
       },
       "priciest": {
-        "slug": "bancolombia",
-        "name": "Bancolombia",
-        "rateEa": 15.74,
-        "loans": 850,
-        "disbursedCop": 230578355413
+        "slug": "banco-de-bogota",
+        "name": "Banco de Bogotá",
+        "rateEa": 15.76,
+        "loans": 699,
+        "disbursedCop": 130850033441
       },
-      "spreadBps": 333,
+      "spreadBps": 336,
       "referencePrincipalCop": 200000000,
       "referenceMonths": 180,
       "referenceLabel": "$200M a 15 años",
-      "monthlyDiffCop": 390184,
-      "copSavedCheapestVsPriciest": 70233147,
-      "copSavedCheapestVsMarket": 61455678
+      "monthlyDiffCop": 393717,
+      "copSavedCheapestVsPriciest": 70868975,
+      "copSavedCheapestVsMarket": 61021542
     },
     {
       "key": "tarjeta",
       "label": "Tarjeta de crédito",
       "short": "Tarjeta",
       "path": "/tarjetas/",
-      "windowStart": "2026-11-06",
-      "windowEnd": "2026-11-27",
+      "windowStart": "2026-11-13",
+      "windowEnd": "2026-12-04",
       "windowWeeks": 4,
       "rankedLendersCount": 26,
-      "marketRateEa": 25.96,
+      "marketRateEa": 25.64,
       "usuraCeilingEa": 29.27,
       "cheapest": {
         "slug": "coopcentral",
         "name": "Coopcentral",
         "rateEa": 20.05,
-        "loans": 4862,
-        "disbursedCop": 1366747712
+        "loans": 4878,
+        "disbursedCop": 1422344461
       },
       "priciest": {
         "slug": "itau",
         "name": "Itaú",
-        "rateEa": 28.31,
-        "loans": 305,
-        "disbursedCop": 337501090
+        "rateEa": 28.47,
+        "loans": 333,
+        "disbursedCop": 407228180
       },
-      "spreadBps": 826,
+      "spreadBps": 842,
       "referencePrincipalCop": 5000000,
       "referenceMonths": 12,
       "referenceLabel": "$5M a 12 cuotas",
-      "monthlyDiffCop": 16294,
-      "copSavedCheapestVsPriciest": 195527,
-      "copSavedCheapestVsMarket": 140732
+      "monthlyDiffCop": 16603,
+      "copSavedCheapestVsPriciest": 199234,
+      "copSavedCheapestVsMarket": 133221
     }
   ],
   "afpGaps": [
@@ -660,65 +660,65 @@
       "label": "Cesantías de largo plazo",
       "short": "Largo plazo",
       "group": "cesantias",
-      "fechaCorte": "2026-12-09",
+      "fechaCorte": "2026-12-10",
       "best": {
         "afp": "colfondos",
         "afpName": "Colfondos",
-        "y1": 5.04,
-        "y3": 10.38,
-        "y5": 7.38,
-        "y10": 7.19,
-        "latestDate": "2026-12-09"
+        "y1": 4.83,
+        "y3": 10.21,
+        "y5": 7.22,
+        "y10": 7.12,
+        "latestDate": "2026-12-10"
       },
       "worst": {
         "afp": "proteccion",
         "afpName": "Protección",
-        "y1": 3.22,
-        "y3": 9.47,
-        "y5": 6.55,
-        "y10": 6.54,
-        "latestDate": "2026-12-08"
+        "y1": 3.88,
+        "y3": 9.6,
+        "y5": 6.64,
+        "y10": 6.58,
+        "latestDate": "2026-12-09"
       },
-      "spreadBps": 83,
+      "spreadBps": 58,
       "referencePrincipalCop": 10000000,
       "horizonYears": 5,
-      "copDiffOn10m5y": 543285,
+      "copDiffOn10m5y": 379143,
       "ranking": [
         {
           "afp": "colfondos",
           "afpName": "Colfondos",
-          "y1": 5.04,
-          "y3": 10.38,
-          "y5": 7.38,
-          "y10": 7.19,
-          "latestDate": "2026-12-09"
+          "y1": 4.83,
+          "y3": 10.21,
+          "y5": 7.22,
+          "y10": 7.12,
+          "latestDate": "2026-12-10"
         },
         {
           "afp": "porvenir",
           "afpName": "Porvenir",
-          "y1": 6.76,
-          "y3": 10.33,
-          "y5": 7.23,
-          "y10": 6.74,
-          "latestDate": "2026-12-03"
+          "y1": 5.07,
+          "y3": 9.95,
+          "y5": 6.97,
+          "y10": 6.61,
+          "latestDate": "2026-12-09"
         },
         {
           "afp": "skandia",
           "afpName": "Skandia",
-          "y1": 4.41,
-          "y3": 10.04,
-          "y5": 6.98,
-          "y10": 6.67,
-          "latestDate": "2026-12-09"
+          "y1": 3.88,
+          "y3": 9.71,
+          "y5": 6.76,
+          "y10": 6.58,
+          "latestDate": "2026-12-10"
         },
         {
           "afp": "proteccion",
           "afpName": "Protección",
-          "y1": 3.22,
-          "y3": 9.47,
-          "y5": 6.55,
-          "y10": 6.54,
-          "latestDate": "2026-12-08"
+          "y1": 3.88,
+          "y3": 9.6,
+          "y5": 6.64,
+          "y10": 6.58,
+          "latestDate": "2026-12-09"
         }
       ]
     },
@@ -727,65 +727,65 @@
       "label": "Fondo moderado",
       "short": "Moderado",
       "group": "pension",
-      "fechaCorte": "2026-12-09",
+      "fechaCorte": "2026-12-10",
       "best": {
-        "afp": "porvenir",
-        "afpName": "Porvenir",
-        "y1": 7.01,
-        "y3": 11.39,
-        "y5": 8.27,
-        "y10": 9.5,
-        "latestDate": "2026-12-03"
+        "afp": "proteccion",
+        "afpName": "Protección",
+        "y1": 4.41,
+        "y3": 11.7,
+        "y5": 8.04,
+        "y10": 9.08,
+        "latestDate": "2026-12-09"
       },
       "worst": {
         "afp": "colfondos",
         "afpName": "Colfondos",
-        "y1": 4.8,
-        "y3": 11.35,
-        "y5": 6.71,
-        "y10": 8.34,
-        "latestDate": "2026-12-09"
+        "y1": 4.57,
+        "y3": 11.26,
+        "y5": 6.58,
+        "y10": 8.3,
+        "latestDate": "2026-12-10"
       },
-      "spreadBps": 156,
+      "spreadBps": 146,
       "referencePrincipalCop": 10000000,
       "horizonYears": 5,
-      "copDiffOn10m5y": 1041388,
+      "copDiffOn10m5y": 968108,
       "ranking": [
-        {
-          "afp": "porvenir",
-          "afpName": "Porvenir",
-          "y1": 7.01,
-          "y3": 11.39,
-          "y5": 8.27,
-          "y10": 9.5,
-          "latestDate": "2026-12-03"
-        },
         {
           "afp": "proteccion",
           "afpName": "Protección",
-          "y1": 3.86,
-          "y3": 11.55,
-          "y5": 7.92,
-          "y10": 9.04,
-          "latestDate": "2026-12-08"
+          "y1": 4.41,
+          "y3": 11.7,
+          "y5": 8.04,
+          "y10": 9.08,
+          "latestDate": "2026-12-09"
+        },
+        {
+          "afp": "porvenir",
+          "afpName": "Porvenir",
+          "y1": 4.91,
+          "y3": 10.96,
+          "y5": 7.94,
+          "y10": 9.32,
+          "latestDate": "2026-12-09"
         },
         {
           "afp": "skandia",
           "afpName": "Skandia",
-          "y1": 4.17,
-          "y3": 11.44,
-          "y5": 7.44,
-          "y10": 8.51,
-          "latestDate": "2026-12-09"
+          "y1": 3.78,
+          "y3": 11.23,
+          "y5": 7.27,
+          "y10": 8.46,
+          "latestDate": "2026-12-10"
         },
         {
           "afp": "colfondos",
           "afpName": "Colfondos",
-          "y1": 4.8,
-          "y3": 11.35,
-          "y5": 6.71,
-          "y10": 8.34,
-          "latestDate": "2026-12-09"
+          "y1": 4.57,
+          "y3": 11.26,
+          "y5": 6.58,
+          "y10": 8.3,
+          "latestDate": "2026-12-10"
         }
       ]
     },
@@ -794,65 +794,65 @@
       "label": "Fondo de mayor riesgo",
       "short": "Mayor riesgo",
       "group": "pension",
-      "fechaCorte": "2026-12-09",
+      "fechaCorte": "2026-12-10",
       "best": {
         "afp": "skandia",
         "afpName": "Skandia",
-        "y1": 5.61,
-        "y3": 15.51,
-        "y5": 9.87,
-        "y10": 9.56,
-        "latestDate": "2026-12-09"
+        "y1": 4.8,
+        "y3": 15.11,
+        "y5": 9.64,
+        "y10": 9.48,
+        "latestDate": "2026-12-10"
       },
       "worst": {
         "afp": "proteccion",
         "afpName": "Protección",
-        "y1": 3.79,
-        "y3": 12.79,
-        "y5": 8.66,
-        "y10": 9.45,
-        "latestDate": "2026-12-08"
+        "y1": 4.38,
+        "y3": 12.97,
+        "y5": 8.8,
+        "y10": 9.51,
+        "latestDate": "2026-12-09"
       },
-      "spreadBps": 121,
+      "spreadBps": 84,
       "referencePrincipalCop": 10000000,
       "horizonYears": 5,
-      "copDiffOn10m5y": 862395,
+      "copDiffOn10m5y": 597683,
       "ranking": [
         {
           "afp": "skandia",
           "afpName": "Skandia",
-          "y1": 5.61,
-          "y3": 15.51,
-          "y5": 9.87,
-          "y10": 9.56,
-          "latestDate": "2026-12-09"
+          "y1": 4.8,
+          "y3": 15.11,
+          "y5": 9.64,
+          "y10": 9.48,
+          "latestDate": "2026-12-10"
         },
         {
           "afp": "porvenir",
           "afpName": "Porvenir",
-          "y1": 7.73,
-          "y3": 13.98,
-          "y5": 9.44,
-          "y10": 9.83,
-          "latestDate": "2026-12-03"
+          "y1": 5.18,
+          "y3": 13.4,
+          "y5": 9.03,
+          "y10": 9.58,
+          "latestDate": "2026-12-09"
         },
         {
           "afp": "colfondos",
           "afpName": "Colfondos",
-          "y1": 5.68,
-          "y3": 13.37,
-          "y5": 9.07,
-          "y10": 10.12,
-          "latestDate": "2026-12-09"
+          "y1": 5.01,
+          "y3": 13.06,
+          "y5": 8.88,
+          "y10": 10.04,
+          "latestDate": "2026-12-10"
         },
         {
           "afp": "proteccion",
           "afpName": "Protección",
-          "y1": 3.79,
-          "y3": 12.79,
-          "y5": 8.66,
-          "y10": 9.45,
-          "latestDate": "2026-12-08"
+          "y1": 4.38,
+          "y3": 12.97,
+          "y5": 8.8,
+          "y10": 9.51,
+          "latestDate": "2026-12-09"
         }
       ]
     }
