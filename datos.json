@@ -4,15 +4,15 @@
   "url": "https://virmont.co/indice-brecha-bancaria/",
   "dataUrl": "https://virmont.co/indice-brecha-bancaria/datos.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "generatedAt": "2026-12-15T10:20:27.542Z",
-  "fechaCorte": "2026-12-15",
+  "generatedAt": "2026-12-20T07:38:27.270Z",
+  "fechaCorte": "2026-12-19",
   "cutoffs": {
-    "cdts": "2026-12-09",
-    "savings": "2026-12-09",
-    "credit": "2026-12-04",
+    "cdts": "2026-12-16",
+    "savings": "2026-12-16",
+    "credit": "2026-12-11",
     "usura": "2026-12-01",
-    "afp": "2026-12-10",
-    "trm": "2026-12-15"
+    "afp": "2026-12-16",
+    "trm": "2026-12-19"
   },
   "sources": [
     {
@@ -20,7 +20,7 @@
       "name": "Tasa de Cambio Representativa del Mercado (TRM)",
       "authority": "Superintendencia Financiera de Colombia",
       "url": "https://www.datos.gov.co/Econom-a-y-Finanzas/Tasa-de-Cambio-Representativa-del-Mercado-TRM/32sa-8pi3",
-      "fechaCorte": "2026-12-15",
+      "fechaCorte": "2026-12-19",
       "rowCount": 120
     },
     {
@@ -28,8 +28,8 @@
       "name": "Tasas de interés de captación y operaciones del mercado monetario (CDT y Ahorro)",
       "authority": "Superintendencia Financiera de Colombia",
       "url": "https://www.datos.gov.co/Econom-a-y-Finanzas/Tasas-de-inter-s-de-captaci-n-y-operaciones-del-me/axk9-g2nh",
-      "fechaCorte": "2026-12-09",
-      "rowCount": 1041
+      "fechaCorte": "2026-12-16",
+      "rowCount": 1027
     },
     {
       "id": "pare-7x5i",
@@ -44,91 +44,78 @@
       "name": "Tasas de interés activas por tipo de crédito (Últimos dos meses)",
       "authority": "Superintendencia Financiera de Colombia",
       "url": "https://www.datos.gov.co/Econom-a-y-Finanzas/Tasas-de-inter-s-activas-por-tipo-de-cr-dito-ltimo/qzsc-9esp",
-      "fechaCorte": "2026-12-04",
-      "rowCount": 1296
+      "fechaCorte": "2026-12-11",
+      "rowCount": 1426
     },
     {
       "id": "uawh-cjvi",
       "name": "Valor de unidad de los Fondos de Pensiones Obligatorias y Cesantías",
       "authority": "Superintendencia Financiera de Colombia",
       "url": "https://www.datos.gov.co/Econom-a-y-Finanzas/Fondo-de-Pensiones-Obligatorias-y-Cesant-as-C-P-L-P/uawh-cjvi",
-      "fechaCorte": "2026-12-10",
-      "rowCount": 99913
+      "fechaCorte": "2026-12-16",
+      "rowCount": 100063
     }
   ],
   "headlineMetrics": {
-    "cdtDeskMedianGapBps": 111,
-    "cdtDeskMedianCopLost50m": 546501,
-    "cdtWidestGapBps": 497,
-    "cdtWidestBank": "Bancolombia",
-    "savingsGapBps": 970,
-    "savingsCopLost10mYear": 970000,
+    "cdtDeskMedianGapBps": 166,
+    "cdtDeskMedianCopLost50m": 817363,
+    "cdtWidestGapBps": 352,
+    "cdtWidestBank": "Banco Serfinanza",
+    "savingsGapBps": 973,
+    "savingsCopLost10mYear": 973000,
     "savingsTopAccountName": "Cuenta Pibank",
     "savingsTopRateEa": 11,
-    "savingsSfcAvgRateEa": 1.3,
-    "libreInversionSpreadBps": 997,
-    "libreInversionCopSaved30m": 4566494,
-    "hipotecarioNoVisSpreadBps": 336,
-    "hipotecarioNoVisCopSaved200m": 70868975,
-    "tarjetaSpreadBps": 842,
-    "tarjetaCopSaved5m": 199234,
-    "afpMaxSpreadBps": 146,
+    "savingsSfcAvgRateEa": 1.27,
+    "libreInversionSpreadBps": 1235,
+    "libreInversionCopSaved30m": 5662697,
+    "hipotecarioNoVisSpreadBps": 338,
+    "hipotecarioNoVisCopSaved200m": 71274852,
+    "tarjetaSpreadBps": 864,
+    "tarjetaCopSaved5m": 204327,
+    "afpMaxSpreadBps": 134,
     "afpMaxSpreadFund": "Fondo moderado",
-    "afpMaxCopDiff10m5y": 968108,
+    "afpMaxCopDiff10m5y": 875024,
     "usuraConsumoEa": 29.27,
     "usuraResolucion": "1908",
-    "trmCurrent": 3502.5,
-    "trmDate": "2026-12-15"
+    "trmCurrent": 3445.69,
+    "trmDate": "2026-12-19"
   },
   "cdtDeskGap": {
-    "fechaCorte": "2026-12-09",
+    "fechaCorte": "2026-12-16",
     "sourceId": "axk9-g2nh",
     "referencePrincipalCop": 50000000,
     "referenceDays": 360,
-    "banksReportingBoth": 12,
-    "medianGapBps": 111,
-    "systemMedianGapBps": 111,
-    "medianRetailRate": 11.75,
-    "medianTreasuryRate": 12.92,
-    "medianCopLostOn50m360d": 546501,
+    "banksReportingBoth": 9,
+    "medianGapBps": 166,
+    "systemMedianGapBps": 166,
+    "medianRetailRate": 11.58,
+    "medianTreasuryRate": 12.91,
+    "medianCopLostOn50m360d": 817363,
     "widestBank": {
-      "slug": "bancolombia",
-      "entity": "Bancolombia",
-      "rawEntity": "Bancolombia",
+      "slug": "banco-serfinanza",
+      "entity": "Banco Serfinanza",
+      "rawEntity": "Banco Serfinanza S.A.",
       "entityType": "Banco",
-      "retailOfficeRate": 10.33,
-      "treasuryRate": 15.3,
-      "gapBps": 497,
-      "copLostOn50m360d": 2446917,
-      "retailVolumeCop": 853578360600,
-      "treasuryVolumeCop": 2268232238040,
+      "retailOfficeRate": 9.68,
+      "treasuryRate": 13.2,
+      "gapBps": 352,
+      "copLostOn50m360d": 1733318,
+      "retailVolumeCop": 8987122030,
+      "treasuryVolumeCop": 30000000000,
       "fogafin": true
     },
     "banks": [
       {
-        "slug": "bancolombia",
-        "entity": "Bancolombia",
-        "rawEntity": "Bancolombia",
+        "slug": "banco-serfinanza",
+        "entity": "Banco Serfinanza",
+        "rawEntity": "Banco Serfinanza S.A.",
         "entityType": "Banco",
-        "retailOfficeRate": 10.33,
-        "treasuryRate": 15.3,
-        "gapBps": 497,
-        "copLostOn50m360d": 2446917,
-        "retailVolumeCop": 853578360600,
-        "treasuryVolumeCop": 2268232238040,
-        "fogafin": true
-      },
-      {
-        "slug": "banco-de-bogota",
-        "entity": "Banco de Bogotá",
-        "rawEntity": "Banco de Bogotá S.A.",
-        "entityType": "Banco",
-        "retailOfficeRate": 11.01,
-        "treasuryRate": 13.33,
-        "gapBps": 232,
-        "copLostOn50m360d": 1142311,
-        "retailVolumeCop": 95569423000,
-        "treasuryVolumeCop": 2712116000,
+        "retailOfficeRate": 9.68,
+        "treasuryRate": 13.2,
+        "gapBps": 352,
+        "copLostOn50m360d": 1733318,
+        "retailVolumeCop": 8987122030,
+        "treasuryVolumeCop": 30000000000,
         "fogafin": true
       },
       {
@@ -136,77 +123,38 @@
         "entity": "Banco Davivienda",
         "rawEntity": "Banco Davivienda",
         "entityType": "Banco",
-        "retailOfficeRate": 10.42,
-        "treasuryRate": 12.23,
-        "gapBps": 181,
-        "copLostOn50m360d": 891292,
-        "retailVolumeCop": 334961178140,
-        "treasuryVolumeCop": 34291300000,
+        "retailOfficeRate": 10.23,
+        "treasuryRate": 12.91,
+        "gapBps": 268,
+        "copLostOn50m360d": 1319664,
+        "retailVolumeCop": 239112286250,
+        "treasuryVolumeCop": 19780192000,
         "fogafin": true
       },
       {
-        "slug": "bbva-colombia",
-        "entity": "BBVA Colombia",
-        "rawEntity": "BBVA Colombia",
+        "slug": "bancolombia",
+        "entity": "Bancolombia",
+        "rawEntity": "Bancolombia",
         "entityType": "Banco",
-        "retailOfficeRate": 11.72,
-        "treasuryRate": 13.28,
-        "gapBps": 156,
-        "copLostOn50m360d": 768075,
-        "retailVolumeCop": 167340750000,
-        "treasuryVolumeCop": 119080000000,
+        "retailOfficeRate": 11.58,
+        "treasuryRate": 13.53,
+        "gapBps": 195,
+        "copLostOn50m360d": 960087,
+        "retailVolumeCop": 566754218170,
+        "treasuryVolumeCop": 77451724240,
         "fogafin": true
       },
       {
-        "slug": "banco-serfinanza",
-        "entity": "Banco Serfinanza",
-        "rawEntity": "Banco Serfinanza S.A.",
+        "slug": "banco-de-bogota",
+        "entity": "Banco de Bogotá",
+        "rawEntity": "Banco de Bogotá S.A.",
         "entityType": "Banco",
-        "retailOfficeRate": 11.61,
-        "treasuryRate": 13,
-        "gapBps": 139,
-        "copLostOn50m360d": 684391,
-        "retailVolumeCop": 9915339620,
-        "treasuryVolumeCop": 286525180,
-        "fogafin": true
-      },
-      {
-        "slug": "banco-itau",
-        "entity": "Banco Itaú",
-        "rawEntity": "Itaú; Banco Itaú.",
-        "entityType": "Banco",
-        "retailOfficeRate": 11.71,
-        "treasuryRate": 12.83,
-        "gapBps": 112,
-        "copLostOn50m360d": 551454,
-        "retailVolumeCop": 2903650080,
-        "treasuryVolumeCop": 500000000,
-        "fogafin": true
-      },
-      {
-        "slug": "banco-pichincha",
-        "entity": "Banco Pichincha",
-        "rawEntity": "Banco Pichincha S.A.",
-        "entityType": "Banco",
-        "retailOfficeRate": 12.6,
-        "treasuryRate": 13.7,
-        "gapBps": 110,
-        "copLostOn50m360d": 541548,
-        "retailVolumeCop": 17765527760,
-        "treasuryVolumeCop": 7515182030,
-        "fogafin": true
-      },
-      {
-        "slug": "banco-de-occidente",
-        "entity": "Banco de Occidente",
-        "rawEntity": "Banco de Occidente",
-        "entityType": "Banco",
-        "retailOfficeRate": 12.23,
-        "treasuryRate": 13.24,
-        "gapBps": 101,
-        "copLostOn50m360d": 497265,
-        "retailVolumeCop": 108926480520,
-        "treasuryVolumeCop": 15000000000,
+        "retailOfficeRate": 11.69,
+        "treasuryRate": 13.58,
+        "gapBps": 189,
+        "copLostOn50m360d": 930537,
+        "retailVolumeCop": 106723082000,
+        "treasuryVolumeCop": 65656205000,
         "fogafin": true
       },
       {
@@ -214,12 +162,38 @@
         "entity": "Crezcamos",
         "rawEntity": "Crezcamos",
         "entityType": "Compañía de Financiamiento",
-        "retailOfficeRate": 11.77,
-        "treasuryRate": 12.6,
-        "gapBps": 83,
-        "copLostOn50m360d": 408671,
-        "retailVolumeCop": 2365888590,
-        "treasuryVolumeCop": 700000000,
+        "retailOfficeRate": 11.14,
+        "treasuryRate": 12.8,
+        "gapBps": 166,
+        "copLostOn50m360d": 817363,
+        "retailVolumeCop": 1885291230,
+        "treasuryVolumeCop": 100000000,
+        "fogafin": true
+      },
+      {
+        "slug": "banco-mundo-mujer",
+        "entity": "Banco Mundo Mujer",
+        "rawEntity": "Banco Mundo Mujer S.A.",
+        "entityType": "Banco",
+        "retailOfficeRate": 11.46,
+        "treasuryRate": 12.91,
+        "gapBps": 145,
+        "copLostOn50m360d": 713943,
+        "retailVolumeCop": 19253201820,
+        "treasuryVolumeCop": 2000000000,
+        "fogafin": true
+      },
+      {
+        "slug": "banco-itau",
+        "entity": "Banco Itaú",
+        "rawEntity": "Itaú; Banco Itaú.",
+        "entityType": "Banco",
+        "retailOfficeRate": 12.63,
+        "treasuryRate": 12.59,
+        "gapBps": -4,
+        "copLostOn50m360d": -19694,
+        "retailVolumeCop": 21089209280,
+        "treasuryVolumeCop": 11000000000,
         "fogafin": true
       },
       {
@@ -227,65 +201,52 @@
         "entity": "Mibanco",
         "rawEntity": "Mibanco S.A.",
         "entityType": "Banco",
-        "retailOfficeRate": 12.13,
-        "treasuryRate": 12.78,
-        "gapBps": 65,
-        "copLostOn50m360d": 320033,
-        "retailVolumeCop": 12695329250,
-        "treasuryVolumeCop": 734930140,
+        "retailOfficeRate": 12.66,
+        "treasuryRate": 12.58,
+        "gapBps": -8,
+        "copLostOn50m360d": -39388,
+        "retailVolumeCop": 21823190650,
+        "treasuryVolumeCop": 459868220,
         "fogafin": true
       },
       {
-        "slug": "credifamilia",
-        "entity": "Credifamilia",
-        "rawEntity": "Credifamilia",
-        "entityType": "Compañía de Financiamiento",
-        "retailOfficeRate": 12.44,
-        "treasuryRate": 12.61,
-        "gapBps": 17,
-        "copLostOn50m360d": 83700,
-        "retailVolumeCop": 1606261520,
-        "treasuryVolumeCop": 2000000000,
-        "fogafin": true
-      },
-      {
-        "slug": "banco-gnb-sudameris",
-        "entity": "Banco GNB Sudameris",
-        "rawEntity": "Banco GNB Sudameris",
+        "slug": "banco-finandina",
+        "entity": "Banco Finandina",
+        "rawEntity": "Finandina Bic o Banco Finandina Bic o Finandina.",
         "entityType": "Banco",
-        "retailOfficeRate": 11.88,
-        "treasuryRate": 11.97,
-        "gapBps": 9,
-        "copLostOn50m360d": 44315,
-        "retailVolumeCop": 82080092000,
-        "treasuryVolumeCop": 10878580000,
+        "retailOfficeRate": 11.96,
+        "treasuryRate": 1,
+        "gapBps": -1096,
+        "copLostOn50m360d": -5400318,
+        "retailVolumeCop": 20587715950,
+        "treasuryVolumeCop": 7518820,
         "fogafin": true
       }
     ],
     "retail360Spread": {
       "best": {
-        "slug": "koa-cf",
-        "entity": "KOA CF",
-        "rate360": 13.36
+        "slug": "banco-pichincha",
+        "entity": "Banco Pichincha",
+        "rate360": 13.38
       },
       "worst": {
         "slug": "confiar",
         "entity": "Confiar",
-        "rate360": 8.92
+        "rate360": 8.89
       },
-      "spreadBps": 444,
-      "copDiffOn50m360d": 2186425,
-      "median360": 12.47,
+      "spreadBps": 449,
+      "copDiffOn50m360d": 2211049,
+      "median360": 12.46,
       "topRetailOfficeEntity": "KOA CF",
-      "topRetailOfficeRate": 12.85,
+      "topRetailOfficeRate": 13.07,
       "entitiesReporting360": 36
     }
   },
   "savingsGap": {
-    "fechaCorte": "2026-12-09",
+    "fechaCorte": "2026-12-16",
     "sourceId": "axk9-g2nh",
     "referencePrincipalCop": 10000000,
-    "sfcWeightedAvgRateEa": 1.3,
+    "sfcWeightedAvgRateEa": 1.27,
     "entitiesReportingOfficial": 36,
     "topAccount": {
       "id": "pibank",
@@ -293,14 +254,14 @@
       "entity": "Banco Pichincha",
       "rateEaBase": 11,
       "rateEaMax": 11,
-      "gapVsSfcAvgBps": 970,
-      "copExtraPer10mYear": 970000,
+      "gapVsSfcAvgBps": 973,
+      "copExtraPer10mYear": 973000,
       "cuotaManejoCop": 0,
       "fogafinLimitCop": 50000000,
       "rateCondition": "Desde $1 sin bolsillos ni metas de gasto; no incluye tarjeta débito (solo transferencias ACH/PSE)"
     },
-    "gapBps": 970,
-    "copLostPer10mYear": 970000,
+    "gapBps": 973,
+    "copLostPer10mYear": 973000,
     "accounts": [
       {
         "id": "pibank",
@@ -308,8 +269,8 @@
         "entity": "Banco Pichincha",
         "rateEaBase": 11,
         "rateEaMax": 11,
-        "gapVsSfcAvgBps": 970,
-        "copExtraPer10mYear": 970000,
+        "gapVsSfcAvgBps": 973,
+        "copExtraPer10mYear": 973000,
         "cuotaManejoCop": 0,
         "fogafinLimitCop": 50000000,
         "rateCondition": "Desde $1 sin bolsillos ni metas de gasto; no incluye tarjeta débito (solo transferencias ACH/PSE)"
@@ -320,8 +281,8 @@
         "entity": "Ualá Compañía de Financiamiento",
         "rateEaBase": 5,
         "rateEaMax": 10.5,
-        "gapVsSfcAvgBps": 920,
-        "copExtraPer10mYear": 920000,
+        "gapVsSfcAvgBps": 923,
+        "copExtraPer10mYear": 923000,
         "cuotaManejoCop": 0,
         "fogafinLimitCop": 50000000,
         "rateCondition": "5,0% E.A. base; sube hasta 10,5% E.A. cumpliendo meta mensual de consumo/transaccionalidad Ualá+"
@@ -332,8 +293,8 @@
         "entity": "RappiPay",
         "rateEaBase": 9,
         "rateEaMax": 10,
-        "gapVsSfcAvgBps": 870,
-        "copExtraPer10mYear": 870000,
+        "gapVsSfcAvgBps": 873,
+        "copExtraPer10mYear": 873000,
         "cuotaManejoCop": 0,
         "fogafinLimitCop": 50000000,
         "rateCondition": "Cerca de 9,0% E.A. en saldo principal; sube hasta 10,0% E.A. en Bóvedas programadas"
@@ -344,8 +305,8 @@
         "entity": "Lulo Bank",
         "rateEaBase": 8,
         "rateEaMax": 10,
-        "gapVsSfcAvgBps": 870,
-        "copExtraPer10mYear": 870000,
+        "gapVsSfcAvgBps": 873,
+        "copExtraPer10mYear": 873000,
         "cuotaManejoCop": 0,
         "fogafinLimitCop": 50000000,
         "rateCondition": "Tasa máxima en Bolsillos / Lulo Pro (con abono de nómina o ingresos recurrentes)"
@@ -356,8 +317,8 @@
         "entity": "Nu. Colombia Compañía de Financiamiento",
         "rateEaBase": 8.75,
         "rateEaMax": 9.35,
-        "gapVsSfcAvgBps": 805,
-        "copExtraPer10mYear": 805000,
+        "gapVsSfcAvgBps": 808,
+        "copExtraPer10mYear": 808000,
         "cuotaManejoCop": 0,
         "fogafinLimitCop": 50000000,
         "rateCondition": "Rendimiento diario al mover el saldo a Cajitas (tasa superior en cajitas con plazo o condición vigente)"
@@ -368,8 +329,8 @@
         "entity": "Bold CF",
         "rateEaBase": 8.5,
         "rateEaMax": 8.5,
-        "gapVsSfcAvgBps": 720,
-        "copExtraPer10mYear": 720000,
+        "gapVsSfcAvgBps": 723,
+        "copExtraPer10mYear": 723000,
         "cuotaManejoCop": 0,
         "fogafinLimitCop": 50000000,
         "rateCondition": "Rendimiento en bolsillos digitales para personas y comercios con datáfono Bold"
@@ -380,8 +341,8 @@
         "entity": "Bancolombia",
         "rateEaBase": 0.05,
         "rateEaMax": 0.25,
-        "gapVsSfcAvgBps": -105,
-        "copExtraPer10mYear": -105000,
+        "gapVsSfcAvgBps": -102,
+        "copExtraPer10mYear": -102000,
         "cuotaManejoCop": 15990,
         "fogafinLimitCop": 50000000,
         "rateCondition": "Tasa estándar de cuenta transaccional (usar Fiducuenta o CDT para rentar)"
@@ -392,65 +353,65 @@
         "slug": "bancolombia",
         "entity": "Bancolombia",
         "effectiveRateEa": 0.07,
-        "balanceCop": 46516851512340,
+        "balanceCop": 48824794371360,
         "gapVsTopAccountBps": 1093,
         "copLostVsTopPer10mYear": 1093000
       },
       {
         "slug": "banco-davivienda",
         "entity": "Banco Davivienda",
-        "effectiveRateEa": 0.73,
-        "balanceCop": 20458576586220,
-        "gapVsTopAccountBps": 1027,
-        "copLostVsTopPer10mYear": 1027000
+        "effectiveRateEa": 0.7,
+        "balanceCop": 21557734008690,
+        "gapVsTopAccountBps": 1030,
+        "copLostVsTopPer10mYear": 1030000
       },
       {
         "slug": "bbva-colombia",
         "entity": "BBVA Colombia",
-        "effectiveRateEa": 0.41,
-        "balanceCop": 12683790698000,
-        "gapVsTopAccountBps": 1059,
-        "copLostVsTopPer10mYear": 1059000
+        "effectiveRateEa": 0.42,
+        "balanceCop": 12609909276000,
+        "gapVsTopAccountBps": 1058,
+        "copLostVsTopPer10mYear": 1058000
       },
       {
         "slug": "nu-colombia-compania-de-financiamiento-s-a",
         "entity": "Nu Colombia",
-        "effectiveRateEa": 8.79,
-        "balanceCop": 7512032204750,
-        "gapVsTopAccountBps": 221,
-        "copLostVsTopPer10mYear": 221000
+        "effectiveRateEa": 8.71,
+        "balanceCop": 7704294483350,
+        "gapVsTopAccountBps": 229,
+        "copLostVsTopPer10mYear": 229000
       },
       {
         "slug": "banco-de-bogota-s-a",
         "entity": "Banco de Bogotá",
-        "effectiveRateEa": 0.69,
-        "balanceCop": 7102823693000,
-        "gapVsTopAccountBps": 1031,
-        "copLostVsTopPer10mYear": 1031000
+        "effectiveRateEa": 0.68,
+        "balanceCop": 7376443749000,
+        "gapVsTopAccountBps": 1032,
+        "copLostVsTopPer10mYear": 1032000
       },
       {
         "slug": "banco-caja-social-s-a",
         "entity": "Banco Caja Social",
         "effectiveRateEa": 0.86,
-        "balanceCop": 6615545806410,
+        "balanceCop": 6733740201890,
         "gapVsTopAccountBps": 1014,
         "copLostVsTopPer10mYear": 1014000
       },
       {
         "slug": "banco-agrario-de-colombia-o-banagrario",
         "entity": "Banco Agrario",
-        "effectiveRateEa": 0.76,
-        "balanceCop": 3621041821000,
-        "gapVsTopAccountBps": 1024,
-        "copLostVsTopPer10mYear": 1024000
+        "effectiveRateEa": 0.74,
+        "balanceCop": 3681106839000,
+        "gapVsTopAccountBps": 1026,
+        "copLostVsTopPer10mYear": 1026000
       },
       {
         "slug": "banco-popular",
         "entity": "Banco Popular",
-        "effectiveRateEa": 2.32,
-        "balanceCop": 3600006393930,
-        "gapVsTopAccountBps": 868,
-        "copLostVsTopPer10mYear": 868000
+        "effectiveRateEa": 2.47,
+        "balanceCop": 3393257494830,
+        "gapVsTopAccountBps": 853,
+        "copLostVsTopPer10mYear": 853000
       }
     ]
   },
@@ -460,198 +421,198 @@
       "label": "Crédito de libre inversión",
       "short": "Libre inversión",
       "path": "/credito/libre-inversion/",
-      "windowStart": "2026-11-13",
-      "windowEnd": "2026-12-04",
+      "windowStart": "2026-11-20",
+      "windowEnd": "2026-12-11",
       "windowWeeks": 4,
       "rankedLendersCount": 27,
-      "marketRateEa": 22.19,
+      "marketRateEa": 22.3,
       "usuraCeilingEa": 29.27,
       "cheapest": {
-        "slug": "confiar",
-        "name": "Confiar",
-        "rateEa": 18.27,
-        "loans": 1296,
-        "disbursedCop": 16285888223
+        "slug": "banco-gnb-sudameris",
+        "name": "Banco GNB Sudameris",
+        "rateEa": 16.03,
+        "loans": 47,
+        "disbursedCop": 2390242210
       },
       "priciest": {
         "slug": "banco-finandina",
         "name": "Banco Finandina",
-        "rateEa": 28.24,
-        "loans": 350,
-        "disbursedCop": 5883957880
+        "rateEa": 28.38,
+        "loans": 317,
+        "disbursedCop": 5311183801
       },
-      "spreadBps": 997,
+      "spreadBps": 1235,
       "referencePrincipalCop": 30000000,
       "referenceMonths": 36,
       "referenceLabel": "$30M a 36 meses",
-      "monthlyDiffCop": 126847,
-      "copSavedCheapestVsPriciest": 4566494,
-      "copSavedCheapestVsMarket": 1801693
+      "monthlyDiffCop": 157297,
+      "copSavedCheapestVsPriciest": 5662697,
+      "copSavedCheapestVsMarket": 2884629
     },
     {
       "key": "libranza",
       "label": "Crédito de libranza",
       "short": "Libranza",
       "path": "/credito/libranza/",
-      "windowStart": "2026-11-13",
-      "windowEnd": "2026-12-04",
+      "windowStart": "2026-11-20",
+      "windowEnd": "2026-12-11",
       "windowWeeks": 4,
       "rankedLendersCount": 23,
-      "marketRateEa": 18.53,
+      "marketRateEa": 18.48,
       "usuraCeilingEa": 29.27,
       "cheapest": {
         "slug": "banco-pichincha",
         "name": "Banco Pichincha",
-        "rateEa": 15.42,
-        "loans": 1189,
-        "disbursedCop": 114290507413
+        "rateEa": 15.5,
+        "loans": 1545,
+        "disbursedCop": 149311321599
       },
       "priciest": {
         "slug": "banco-serfinanza",
         "name": "Banco Serfinanza",
-        "rateEa": 24.64,
-        "loans": 1182,
-        "disbursedCop": 20838841346
+        "rateEa": 24.96,
+        "loans": 968,
+        "disbursedCop": 16014840158
       },
-      "spreadBps": 922,
+      "spreadBps": 946,
       "referencePrincipalCop": 30000000,
       "referenceMonths": 48,
       "referenceLabel": "$30M a 48 meses",
-      "monthlyDiffCop": 122690,
-      "copSavedCheapestVsPriciest": 5889118,
-      "copSavedCheapestVsMarket": 1982039
+      "monthlyDiffCop": 125898,
+      "copSavedCheapestVsPriciest": 6043084,
+      "copSavedCheapestVsMarket": 1899226
     },
     {
       "key": "vehiculo",
       "label": "Crédito de vehículo",
       "short": "Vehículo",
       "path": "/credito/vehiculo/",
-      "windowStart": "2026-11-13",
-      "windowEnd": "2026-12-04",
+      "windowStart": "2026-11-20",
+      "windowEnd": "2026-12-11",
       "windowWeeks": 4,
       "rankedLendersCount": 11,
-      "marketRateEa": 19.95,
+      "marketRateEa": 19.54,
       "usuraCeilingEa": 29.27,
       "cheapest": {
         "slug": "bancolombia",
         "name": "Bancolombia",
-        "rateEa": 16.33,
-        "loans": 2186,
-        "disbursedCop": 188483765609
+        "rateEa": 15.59,
+        "loans": 2334,
+        "disbursedCop": 204496903197
       },
       "priciest": {
         "slug": "banco-finandina",
         "name": "Banco Finandina",
-        "rateEa": 22.13,
-        "loans": 3129,
-        "disbursedCop": 229087234430
+        "rateEa": 22.12,
+        "loans": 3133,
+        "disbursedCop": 231355022642
       },
-      "spreadBps": 580,
+      "spreadBps": 653,
       "referencePrincipalCop": 60000000,
       "referenceMonths": 60,
       "referenceLabel": "$60M a 60 meses",
-      "monthlyDiffCop": 160556,
-      "copSavedCheapestVsPriciest": 9633359,
-      "copSavedCheapestVsMarket": 5998496
+      "monthlyDiffCop": 180600,
+      "copSavedCheapestVsPriciest": 10836013,
+      "copSavedCheapestVsMarket": 6535950
     },
     {
       "key": "vivienda-vis",
       "label": "Crédito hipotecario VIS",
       "short": "Vivienda VIS",
       "path": "/credito/hipotecario/",
-      "windowStart": "2026-11-13",
-      "windowEnd": "2026-12-04",
+      "windowStart": "2026-11-20",
+      "windowEnd": "2026-12-11",
       "windowWeeks": 4,
       "rankedLendersCount": 10,
-      "marketRateEa": 14.28,
+      "marketRateEa": 14.33,
       "usuraCeilingEa": null,
       "cheapest": {
         "slug": "fondo-nacional-del-ahorro",
         "name": "Fondo Nacional del Ahorro",
-        "rateEa": 11.54,
-        "loans": 679,
-        "disbursedCop": 79559006279
+        "rateEa": 11.52,
+        "loans": 610,
+        "disbursedCop": 71154545076
       },
       "priciest": {
         "slug": "bancolombia",
         "name": "Bancolombia",
         "rateEa": 15.21,
-        "loans": 1177,
-        "disbursedCop": 155859816539
+        "loans": 1205,
+        "disbursedCop": 160261794032
       },
-      "spreadBps": 367,
+      "spreadBps": 369,
       "referencePrincipalCop": 200000000,
       "referenceMonths": 180,
       "referenceLabel": "$200M a 15 años",
-      "monthlyDiffCop": 426573,
-      "copSavedCheapestVsPriciest": 76783113,
-      "copSavedCheapestVsMarket": 57021309
+      "monthlyDiffCop": 428843,
+      "copSavedCheapestVsPriciest": 77191803,
+      "copSavedCheapestVsMarket": 58487749
     },
     {
       "key": "vivienda-novis",
       "label": "Crédito hipotecario No VIS",
       "short": "Vivienda No VIS",
       "path": "/credito/hipotecario/",
-      "windowStart": "2026-11-13",
-      "windowEnd": "2026-12-04",
+      "windowStart": "2026-11-20",
+      "windowEnd": "2026-12-11",
       "windowWeeks": 4,
       "rankedLendersCount": 9,
-      "marketRateEa": 15.3,
+      "marketRateEa": 15.31,
       "usuraCeilingEa": null,
       "cheapest": {
         "slug": "fondo-nacional-del-ahorro",
         "name": "Fondo Nacional del Ahorro",
-        "rateEa": 12.4,
-        "loans": 164,
-        "disbursedCop": 40954053060
+        "rateEa": 12.37,
+        "loans": 162,
+        "disbursedCop": 40264685275
       },
       "priciest": {
         "slug": "banco-de-bogota",
         "name": "Banco de Bogotá",
-        "rateEa": 15.76,
-        "loans": 699,
-        "disbursedCop": 130850033441
+        "rateEa": 15.75,
+        "loans": 683,
+        "disbursedCop": 130791457990
       },
-      "spreadBps": 336,
+      "spreadBps": 338,
       "referencePrincipalCop": 200000000,
       "referenceMonths": 180,
       "referenceLabel": "$200M a 15 años",
-      "monthlyDiffCop": 393717,
-      "copSavedCheapestVsPriciest": 70868975,
-      "copSavedCheapestVsMarket": 61021542
+      "monthlyDiffCop": 395971,
+      "copSavedCheapestVsPriciest": 71274852,
+      "copSavedCheapestVsMarket": 61855560
     },
     {
       "key": "tarjeta",
       "label": "Tarjeta de crédito",
       "short": "Tarjeta",
       "path": "/tarjetas/",
-      "windowStart": "2026-11-13",
-      "windowEnd": "2026-12-04",
+      "windowStart": "2026-11-20",
+      "windowEnd": "2026-12-11",
       "windowWeeks": 4,
       "rankedLendersCount": 26,
-      "marketRateEa": 25.64,
+      "marketRateEa": 25.42,
       "usuraCeilingEa": 29.27,
       "cheapest": {
         "slug": "coopcentral",
         "name": "Coopcentral",
         "rateEa": 20.05,
-        "loans": 4878,
-        "disbursedCop": 1422344461
+        "loans": 4851,
+        "disbursedCop": 1477356890
       },
       "priciest": {
         "slug": "itau",
         "name": "Itaú",
-        "rateEa": 28.47,
-        "loans": 333,
-        "disbursedCop": 407228180
+        "rateEa": 28.69,
+        "loans": 315,
+        "disbursedCop": 382385652
       },
-      "spreadBps": 842,
+      "spreadBps": 864,
       "referencePrincipalCop": 5000000,
       "referenceMonths": 12,
       "referenceLabel": "$5M a 12 cuotas",
-      "monthlyDiffCop": 16603,
-      "copSavedCheapestVsPriciest": 199234,
-      "copSavedCheapestVsMarket": 133221
+      "monthlyDiffCop": 17027,
+      "copSavedCheapestVsPriciest": 204327,
+      "copSavedCheapestVsMarket": 128049
     }
   ],
   "afpGaps": [
@@ -660,65 +621,65 @@
       "label": "Cesantías de largo plazo",
       "short": "Largo plazo",
       "group": "cesantias",
-      "fechaCorte": "2026-12-10",
+      "fechaCorte": "2026-12-16",
       "best": {
         "afp": "colfondos",
         "afpName": "Colfondos",
-        "y1": 4.83,
-        "y3": 10.21,
-        "y5": 7.22,
-        "y10": 7.12,
-        "latestDate": "2026-12-10"
+        "y1": 3.88,
+        "y3": 9.06,
+        "y5": 6.85,
+        "y10": 6.96,
+        "latestDate": "2026-12-15"
       },
       "worst": {
         "afp": "proteccion",
         "afpName": "Protección",
-        "y1": 3.88,
-        "y3": 9.6,
-        "y5": 6.64,
-        "y10": 6.58,
-        "latestDate": "2026-12-09"
+        "y1": 2.96,
+        "y3": 8.28,
+        "y5": 6.16,
+        "y10": 6.38,
+        "latestDate": "2026-12-16"
       },
-      "spreadBps": 58,
+      "spreadBps": 69,
       "referencePrincipalCop": 10000000,
       "horizonYears": 5,
-      "copDiffOn10m5y": 379143,
+      "copDiffOn10m5y": 443924,
       "ranking": [
         {
           "afp": "colfondos",
           "afpName": "Colfondos",
-          "y1": 4.83,
-          "y3": 10.21,
-          "y5": 7.22,
-          "y10": 7.12,
-          "latestDate": "2026-12-10"
-        },
-        {
-          "afp": "porvenir",
-          "afpName": "Porvenir",
-          "y1": 5.07,
-          "y3": 9.95,
-          "y5": 6.97,
-          "y10": 6.61,
-          "latestDate": "2026-12-09"
+          "y1": 3.88,
+          "y3": 9.06,
+          "y5": 6.85,
+          "y10": 6.96,
+          "latestDate": "2026-12-15"
         },
         {
           "afp": "skandia",
           "afpName": "Skandia",
-          "y1": 3.88,
-          "y3": 9.71,
-          "y5": 6.76,
-          "y10": 6.58,
-          "latestDate": "2026-12-10"
+          "y1": 3.4,
+          "y3": 8.69,
+          "y5": 6.49,
+          "y10": 6.46,
+          "latestDate": "2026-12-16"
+        },
+        {
+          "afp": "porvenir",
+          "afpName": "Porvenir",
+          "y1": 3.89,
+          "y3": 8.71,
+          "y5": 6.42,
+          "y10": 6.41,
+          "latestDate": "2026-12-15"
         },
         {
           "afp": "proteccion",
           "afpName": "Protección",
-          "y1": 3.88,
-          "y3": 9.6,
-          "y5": 6.64,
-          "y10": 6.58,
-          "latestDate": "2026-12-09"
+          "y1": 2.96,
+          "y3": 8.28,
+          "y5": 6.16,
+          "y10": 6.38,
+          "latestDate": "2026-12-16"
         }
       ]
     },
@@ -727,65 +688,65 @@
       "label": "Fondo moderado",
       "short": "Moderado",
       "group": "pension",
-      "fechaCorte": "2026-12-10",
+      "fechaCorte": "2026-12-16",
       "best": {
         "afp": "proteccion",
         "afpName": "Protección",
-        "y1": 4.41,
-        "y3": 11.7,
-        "y5": 8.04,
-        "y10": 9.08,
-        "latestDate": "2026-12-09"
+        "y1": 3.32,
+        "y3": 10.39,
+        "y5": 7.57,
+        "y10": 8.88,
+        "latestDate": "2026-12-16"
       },
       "worst": {
         "afp": "colfondos",
         "afpName": "Colfondos",
-        "y1": 4.57,
-        "y3": 11.26,
-        "y5": 6.58,
-        "y10": 8.3,
-        "latestDate": "2026-12-10"
+        "y1": 3.61,
+        "y3": 10.14,
+        "y5": 6.23,
+        "y10": 8.13,
+        "latestDate": "2026-12-15"
       },
-      "spreadBps": 146,
+      "spreadBps": 134,
       "referencePrincipalCop": 10000000,
       "horizonYears": 5,
-      "copDiffOn10m5y": 968108,
+      "copDiffOn10m5y": 875024,
       "ranking": [
         {
           "afp": "proteccion",
           "afpName": "Protección",
-          "y1": 4.41,
-          "y3": 11.7,
-          "y5": 8.04,
-          "y10": 9.08,
-          "latestDate": "2026-12-09"
+          "y1": 3.32,
+          "y3": 10.39,
+          "y5": 7.57,
+          "y10": 8.88,
+          "latestDate": "2026-12-16"
         },
         {
           "afp": "porvenir",
           "afpName": "Porvenir",
-          "y1": 4.91,
-          "y3": 10.96,
-          "y5": 7.94,
-          "y10": 9.32,
-          "latestDate": "2026-12-09"
+          "y1": 3.52,
+          "y3": 9.71,
+          "y5": 7.33,
+          "y10": 9.1,
+          "latestDate": "2026-12-15"
         },
         {
           "afp": "skandia",
           "afpName": "Skandia",
-          "y1": 3.78,
-          "y3": 11.23,
-          "y5": 7.27,
-          "y10": 8.46,
-          "latestDate": "2026-12-10"
+          "y1": 3.27,
+          "y3": 10.2,
+          "y5": 7.04,
+          "y10": 8.32,
+          "latestDate": "2026-12-16"
         },
         {
           "afp": "colfondos",
           "afpName": "Colfondos",
-          "y1": 4.57,
-          "y3": 11.26,
-          "y5": 6.58,
-          "y10": 8.3,
-          "latestDate": "2026-12-10"
+          "y1": 3.61,
+          "y3": 10.14,
+          "y5": 6.23,
+          "y10": 8.13,
+          "latestDate": "2026-12-15"
         }
       ]
     },
@@ -794,65 +755,65 @@
       "label": "Fondo de mayor riesgo",
       "short": "Mayor riesgo",
       "group": "pension",
-      "fechaCorte": "2026-12-10",
+      "fechaCorte": "2026-12-16",
       "best": {
         "afp": "skandia",
         "afpName": "Skandia",
-        "y1": 4.8,
-        "y3": 15.11,
-        "y5": 9.64,
-        "y10": 9.48,
-        "latestDate": "2026-12-10"
+        "y1": 3.99,
+        "y3": 13.89,
+        "y5": 9.34,
+        "y10": 9.26,
+        "latestDate": "2026-12-16"
       },
       "worst": {
         "afp": "proteccion",
         "afpName": "Protección",
-        "y1": 4.38,
-        "y3": 12.97,
-        "y5": 8.8,
-        "y10": 9.51,
-        "latestDate": "2026-12-09"
+        "y1": 2.72,
+        "y3": 11.39,
+        "y5": 8.2,
+        "y10": 9.21,
+        "latestDate": "2026-12-16"
       },
-      "spreadBps": 84,
+      "spreadBps": 114,
       "referencePrincipalCop": 10000000,
       "horizonYears": 5,
-      "copDiffOn10m5y": 597683,
+      "copDiffOn10m5y": 797876,
       "ranking": [
         {
           "afp": "skandia",
           "afpName": "Skandia",
-          "y1": 4.8,
-          "y3": 15.11,
-          "y5": 9.64,
-          "y10": 9.48,
-          "latestDate": "2026-12-10"
-        },
-        {
-          "afp": "porvenir",
-          "afpName": "Porvenir",
-          "y1": 5.18,
-          "y3": 13.4,
-          "y5": 9.03,
-          "y10": 9.58,
-          "latestDate": "2026-12-09"
+          "y1": 3.99,
+          "y3": 13.89,
+          "y5": 9.34,
+          "y10": 9.26,
+          "latestDate": "2026-12-16"
         },
         {
           "afp": "colfondos",
           "afpName": "Colfondos",
-          "y1": 5.01,
-          "y3": 13.06,
-          "y5": 8.88,
-          "y10": 10.04,
-          "latestDate": "2026-12-10"
+          "y1": 3.8,
+          "y3": 11.84,
+          "y5": 8.54,
+          "y10": 9.82,
+          "latestDate": "2026-12-15"
+        },
+        {
+          "afp": "porvenir",
+          "afpName": "Porvenir",
+          "y1": 3.09,
+          "y3": 11.92,
+          "y5": 8.33,
+          "y10": 9.27,
+          "latestDate": "2026-12-15"
         },
         {
           "afp": "proteccion",
           "afpName": "Protección",
-          "y1": 4.38,
-          "y3": 12.97,
-          "y5": 8.8,
-          "y10": 9.51,
-          "latestDate": "2026-12-09"
+          "y1": 2.72,
+          "y3": 11.39,
+          "y5": 8.2,
+          "y10": 9.21,
+          "latestDate": "2026-12-16"
         }
       ]
     }
