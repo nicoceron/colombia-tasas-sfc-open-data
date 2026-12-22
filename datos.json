@@ -288,6 +288,18 @@
         "rateCondition": "5,0% E.A. base; sube hasta 10,5% E.A. cumpliendo meta mensual de consumo/transaccionalidad Ualá+"
       },
       {
+        "id": "lulo-bank",
+        "name": "Lulo Cuenta + Bolsillos",
+        "entity": "Lulo Bank",
+        "rateEaBase": 9.5,
+        "rateEaMax": 10,
+        "gapVsSfcAvgBps": 873,
+        "copExtraPer10mYear": 873000,
+        "cuotaManejoCop": 0,
+        "fogafinLimitCop": 50000000,
+        "rateCondition": "Bolsillo Flex estándar al 9,5% E.A. o al 10% E.A. con Lulo Pro. No aplica al saldo principal."
+      },
+      {
         "id": "rappipay",
         "name": "RappiCuenta + Bóvedas",
         "entity": "RappiPay",
@@ -298,18 +310,6 @@
         "cuotaManejoCop": 0,
         "fogafinLimitCop": 50000000,
         "rateCondition": "Cerca de 9,0% E.A. en saldo principal; sube hasta 10,0% E.A. en Bóvedas programadas"
-      },
-      {
-        "id": "lulo-bank",
-        "name": "Lulo Cuenta + Bolsillos",
-        "entity": "Lulo Bank",
-        "rateEaBase": 8,
-        "rateEaMax": 10,
-        "gapVsSfcAvgBps": 873,
-        "copExtraPer10mYear": 873000,
-        "cuotaManejoCop": 0,
-        "fogafinLimitCop": 50000000,
-        "rateCondition": "Tasa máxima en Bolsillos / Lulo Pro (con abono de nómina o ingresos recurrentes)"
       },
       {
         "id": "nu-colombia",
