@@ -1,10 +1,14 @@
 slug,entity,retail_office_ea_pct,treasury_ea_pct,gap_bps,cop_lost_on_50m_360d,fogafin,fecha_corte
-banco-serfinanza,Banco Serfinanza,9.68,13.2,352,1733318,true,2026-12-16
-banco-davivienda,Banco Davivienda,10.23,12.91,268,1319664,true,2026-12-16
-bancolombia,Bancolombia,11.58,13.53,195,960087,true,2026-12-16
-banco-de-bogota,Banco de Bogotá,11.69,13.58,189,930537,true,2026-12-16
-crezcamos,Crezcamos,11.14,12.8,166,817363,true,2026-12-16
-banco-mundo-mujer,Banco Mundo Mujer,11.46,12.91,145,713943,true,2026-12-16
-banco-itau,Banco Itaú,12.63,12.59,-4,-19694,true,2026-12-16
-mibanco,Mibanco,12.66,12.58,-8,-39388,true,2026-12-16
-banco-finandina,Banco Finandina,11.96,1,-1096,-5400318,true,2026-12-16
+bancolombia,Bancolombia,11.52,13.62,210,1033938,true,2026-12-18
+banco-davivienda,Banco Davivienda,10.18,12.23,205,1009489,true,2026-12-18
+banco-popular,Banco Popular,11.47,13.25,178,876408,true,2026-12-18
+iris-cf,Iris CF,11.48,13.04,156,768097,true,2026-12-18
+banco-gnb-sudameris,Banco GNB Sudameris,11.23,12.6,137,674575,true,2026-12-18
+bbva-colombia,BBVA Colombia,11.98,13.26,128,630206,true,2026-12-18
+banco-itau,Banco Itaú,11.48,12.7,122,600704,true,2026-12-18
+banco-de-bogota,Banco de Bogotá,12.51,13.56,105,516940,true,2026-12-18
+crezcamos,Crezcamos,11.52,12.5,98,482537,true,2026-12-18
+bancamia,Bancamía,12.32,12.61,29,142784,true,2026-12-18
+mibanco,Mibanco,12.45,12.41,-4,-19694,true,2026-12-18
+banco-de-occidente,Banco de Occidente,12.66,12.6,-6,-29541,true,2026-12-18
+banco-finandina,Banco Finandina,11.93,1,-1093,-5385546,true,2026-12-18
