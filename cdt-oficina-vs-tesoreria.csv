@@ -1,11 +1,11 @@
 slug,entity,retail_office_ea_pct,treasury_ea_pct,gap_bps,cop_lost_on_50m_360d,fogafin,fecha_corte
-banco-davivienda,Banco Davivienda,10.27,12.96,269,1324580,true,2026-12-22
-banco-de-bogota,Banco de Bogotá,11.29,13.54,225,1107812,true,2026-12-22
-banco-falabella,Banco Falabella,11.42,13.43,201,989644,true,2026-12-22
-av-villas,AV Villas,11.25,13.25,200,984741,true,2026-12-22
-bancolombia,Bancolombia,11.6,13.51,191,940393,true,2026-12-22
-bbva-colombia,BBVA Colombia,11.66,13.28,162,797619,true,2026-12-22
-banco-itau,Banco Itaú,11.77,13.21,144,708993,true,2026-12-22
-crezcamos,Crezcamos,11.38,12.31,93,457927,true,2026-12-22
-mibanco,Mibanco,12.67,13.04,37,182164,true,2026-12-22
-banco-finandina,Banco Finandina,13.17,13.15,-2,-9846,true,2026-12-22
+bbva-colombia,BBVA Colombia,10.93,13.3,237,1166938,true,2026-12-23
+bancolombia,Bancolombia,11.64,13.86,222,1092997,true,2026-12-23
+crezcamos,Crezcamos,11.18,13.4,222,1093058,true,2026-12-23
+banco-de-bogota,Banco de Bogotá,11.46,13.58,212,1043792,true,2026-12-23
+iris-cf,Iris CF,11.93,13.5,157,772978,true,2026-12-23
+banco-popular,Banco Popular,10.97,12.25,128,630284,true,2026-12-23
+banco-davivienda,Banco Davivienda,10.66,11.92,126,620460,true,2026-12-23
+banco-finandina,Banco Finandina,12.43,12.89,46,226479,true,2026-12-23
+banco-itau,Banco Itaú,12.86,12.6,-26,-128009,true,2026-12-23
+mibanco,Mibanco,12.99,12.15,-84,-413575,true,2026-12-23
