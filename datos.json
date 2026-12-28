@@ -4,15 +4,15 @@
   "url": "https://virmont.co/indice-brecha-bancaria/",
   "dataUrl": "https://virmont.co/indice-brecha-bancaria/datos.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "generatedAt": "2026-12-25T18:57:22.951Z",
-  "fechaCorte": "2026-12-25",
+  "generatedAt": "2026-12-28T22:53:50.797Z",
+  "fechaCorte": "2026-12-29",
   "cutoffs": {
     "cdts": "2026-12-23",
     "savings": "2026-12-23",
     "credit": "2026-12-18",
     "usura": "2026-12-01",
     "afp": "2026-12-23",
-    "trm": "2026-12-25"
+    "trm": "2026-12-29"
   },
   "sources": [
     {
@@ -20,7 +20,7 @@
       "name": "Tasa de Cambio Representativa del Mercado (TRM)",
       "authority": "Superintendencia Financiera de Colombia",
       "url": "https://www.datos.gov.co/Econom-a-y-Finanzas/Tasa-de-Cambio-Representativa-del-Mercado-TRM/32sa-8pi3",
-      "fechaCorte": "2026-12-25",
+      "fechaCorte": "2026-12-29",
       "rowCount": 120
     },
     {
@@ -45,7 +45,7 @@
       "authority": "Superintendencia Financiera de Colombia",
       "url": "https://www.datos.gov.co/Econom-a-y-Finanzas/Tasas-de-inter-s-activas-por-tipo-de-cr-dito-ltimo/qzsc-9esp",
       "fechaCorte": "2026-12-18",
-      "rowCount": 1555
+      "rowCount": 895
     },
     {
       "id": "uawh-cjvi",
@@ -77,8 +77,8 @@
     "afpMaxCopDiff10m5y": 937026,
     "usuraConsumoEa": 29.27,
     "usuraResolucion": "1908",
-    "trmCurrent": 3386.6,
-    "trmDate": "2026-12-25"
+    "trmCurrent": 3406.91,
+    "trmDate": "2026-12-29"
   },
   "cdtDeskGap": {
     "fechaCorte": "2026-12-23",
