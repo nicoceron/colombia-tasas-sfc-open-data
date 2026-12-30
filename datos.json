@@ -4,15 +4,15 @@
   "url": "https://virmont.co/indice-brecha-bancaria/",
   "dataUrl": "https://virmont.co/indice-brecha-bancaria/datos.json",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "generatedAt": "2026-12-29T20:21:53.945Z",
-  "fechaCorte": "2026-12-29",
+  "generatedAt": "2026-12-30T01:13:35.652Z",
+  "fechaCorte": "2026-12-30",
   "cutoffs": {
     "cdts": "2026-12-24",
     "savings": "2026-12-24",
     "credit": "2026-12-18",
     "usura": "2026-12-01",
     "afp": "2026-12-27",
-    "trm": "2026-12-29"
+    "trm": "2026-12-30"
   },
   "sources": [
     {
@@ -20,7 +20,7 @@
       "name": "Tasa de Cambio Representativa del Mercado (TRM)",
       "authority": "Superintendencia Financiera de Colombia",
       "url": "https://www.datos.gov.co/Econom-a-y-Finanzas/Tasa-de-Cambio-Representativa-del-Mercado-TRM/32sa-8pi3",
-      "fechaCorte": "2026-12-29",
+      "fechaCorte": "2026-12-30",
       "rowCount": 120
     },
     {
@@ -61,10 +61,10 @@
     "cdtDeskMedianCopLost50m": 701644,
     "cdtWidestGapBps": 259,
     "cdtWidestBank": "Banco Davivienda",
-    "savingsGapBps": 975,
-    "savingsCopLost10mYear": 975000,
-    "savingsTopAccountName": "Cuenta Pibank",
-    "savingsTopRateEa": 11,
+    "savingsGapBps": 1175,
+    "savingsCopLost10mYear": 1175000,
+    "savingsTopAccountName": "RappiCuenta + Bóvedas",
+    "savingsTopRateEa": 13,
     "savingsSfcAvgRateEa": 1.25,
     "libreInversionSpreadBps": 1348,
     "libreInversionCopSaved30m": 6182835,
@@ -77,8 +77,8 @@
     "afpMaxCopDiff10m5y": 806946,
     "usuraConsumoEa": 29.27,
     "usuraResolucion": "1908",
-    "trmCurrent": 3406.91,
-    "trmDate": "2026-12-29"
+    "trmCurrent": 3419.64,
+    "trmDate": "2026-12-30"
   },
   "cdtDeskGap": {
     "fechaCorte": "2026-12-24",
@@ -236,20 +236,32 @@
     "sfcWeightedAvgRateEa": 1.25,
     "entitiesReportingOfficial": 36,
     "topAccount": {
-      "id": "pibank",
-      "name": "Cuenta Pibank",
-      "entity": "Banco Pichincha",
-      "rateEaBase": 11,
-      "rateEaMax": 11,
-      "gapVsSfcAvgBps": 975,
-      "copExtraPer10mYear": 975000,
+      "id": "rappipay",
+      "name": "RappiCuenta + Bóvedas",
+      "entity": "RappiPay",
+      "rateEaBase": 9,
+      "rateEaMax": 13,
+      "gapVsSfcAvgBps": 1175,
+      "copExtraPer10mYear": 1175000,
       "cuotaManejoCop": 0,
       "fogafinLimitCop": 50000000,
-      "rateCondition": "Desde $1 sin bolsillos ni metas de gasto; no incluye tarjeta débito (solo transferencias ACH/PSE)"
+      "rateCondition": "9,0% E.A. en Bolsillos con liquidez inmediata (0,1% E.A. fuera de Bolsillos); Bóvedas a plazo desde 9,8% (60d) hasta 13,0% E.A. a 540 días (retiro anticipado al 0,1% E.A.)"
     },
-    "gapBps": 975,
-    "copLostPer10mYear": 975000,
+    "gapBps": 1175,
+    "copLostPer10mYear": 1175000,
     "accounts": [
+      {
+        "id": "rappipay",
+        "name": "RappiCuenta + Bóvedas",
+        "entity": "RappiPay",
+        "rateEaBase": 9,
+        "rateEaMax": 13,
+        "gapVsSfcAvgBps": 1175,
+        "copExtraPer10mYear": 1175000,
+        "cuotaManejoCop": 0,
+        "fogafinLimitCop": 50000000,
+        "rateCondition": "9,0% E.A. en Bolsillos con liquidez inmediata (0,1% E.A. fuera de Bolsillos); Bóvedas a plazo desde 9,8% (60d) hasta 13,0% E.A. a 540 días (retiro anticipado al 0,1% E.A.)"
+      },
       {
         "id": "pibank",
         "name": "Cuenta Pibank",
@@ -272,7 +284,19 @@
         "copExtraPer10mYear": 925000,
         "cuotaManejoCop": 0,
         "fogafinLimitCop": 50000000,
-        "rateCondition": "5,0% E.A. base; sube hasta 10,5% E.A. cumpliendo meta mensual de consumo/transaccionalidad Ualá+"
+        "rateCondition": "5,0% E.A. base; sube a 8,25% con 1 compra/mes (Plus) y hasta 10,5% E.A. acumulando $400.000/mes con tarjeta débito (Pro), sobre saldos hasta $10,5M"
+      },
+      {
+        "id": "bold",
+        "name": "Cuenta Bold (Bolsillos)",
+        "entity": "Bold CF",
+        "rateEaBase": 10,
+        "rateEaMax": 10,
+        "gapVsSfcAvgBps": 875,
+        "copExtraPer10mYear": 875000,
+        "cuotaManejoCop": 0,
+        "fogafinLimitCop": 50000000,
+        "rateCondition": "10,0% E.A. en hasta 10 bolsillos digitales para personas y negocios; liquidez inmediata sin cuota de manejo"
       },
       {
         "id": "lulo-bank",
@@ -284,43 +308,19 @@
         "copExtraPer10mYear": 875000,
         "cuotaManejoCop": 0,
         "fogafinLimitCop": 50000000,
-        "rateCondition": "Bolsillo Flex estándar al 9,5% E.A. o al 10% E.A. con Lulo Pro. No aplica al saldo principal."
-      },
-      {
-        "id": "rappipay",
-        "name": "RappiCuenta + Bóvedas",
-        "entity": "RappiPay",
-        "rateEaBase": 9,
-        "rateEaMax": 10,
-        "gapVsSfcAvgBps": 875,
-        "copExtraPer10mYear": 875000,
-        "cuotaManejoCop": 0,
-        "fogafinLimitCop": 50000000,
-        "rateCondition": "Cerca de 9,0% E.A. en saldo principal; sube hasta 10,0% E.A. en Bóvedas programadas"
+        "rateCondition": "Bolsillo Flex estándar al 9,5% E.A. o al 10,0% E.A. con Lulo Pro (sin plazos mínimos); el saldo principal fuera de bolsillos renta 0,1% E.A."
       },
       {
         "id": "nu-colombia",
         "name": "Cuenta Nu (Cajitas)",
         "entity": "Nu. Colombia Compañía de Financiamiento",
-        "rateEaBase": 8.75,
-        "rateEaMax": 9.35,
-        "gapVsSfcAvgBps": 810,
-        "copExtraPer10mYear": 810000,
+        "rateEaBase": 9.4,
+        "rateEaMax": 9.4,
+        "gapVsSfcAvgBps": 815,
+        "copExtraPer10mYear": 815000,
         "cuotaManejoCop": 0,
         "fogafinLimitCop": 50000000,
-        "rateCondition": "Rendimiento diario al mover el saldo a Cajitas (tasa superior en cajitas con plazo o condición vigente)"
-      },
-      {
-        "id": "bold",
-        "name": "Cuenta Bold (Bolsillos)",
-        "entity": "Bold CF",
-        "rateEaBase": 8.5,
-        "rateEaMax": 8.5,
-        "gapVsSfcAvgBps": 725,
-        "copExtraPer10mYear": 725000,
-        "cuotaManejoCop": 0,
-        "fogafinLimitCop": 50000000,
-        "rateCondition": "Rendimiento en bolsillos digitales para personas y comercios con datáfono Bold"
+        "rateCondition": "9,40% E.A. en Cajitas de Ahorro (vigente desde el 24 dic 2026) con liquidez 24/7; el saldo principal fuera de Cajitas renta 0,1% E.A."
       },
       {
         "id": "bancolombia-tradicional",
@@ -341,64 +341,64 @@
         "entity": "Bancolombia",
         "effectiveRateEa": 0.07,
         "balanceCop": 50677883614840,
-        "gapVsTopAccountBps": 1093,
-        "copLostVsTopPer10mYear": 1093000
+        "gapVsTopAccountBps": 1293,
+        "copLostVsTopPer10mYear": 1293000
       },
       {
         "slug": "banco-davivienda",
         "entity": "Banco Davivienda",
         "effectiveRateEa": 0.68,
         "balanceCop": 22439457930200,
-        "gapVsTopAccountBps": 1032,
-        "copLostVsTopPer10mYear": 1032000
+        "gapVsTopAccountBps": 1232,
+        "copLostVsTopPer10mYear": 1232000
       },
       {
         "slug": "bbva-colombia",
         "entity": "BBVA Colombia",
         "effectiveRateEa": 0.4,
         "balanceCop": 13584441751000,
-        "gapVsTopAccountBps": 1060,
-        "copLostVsTopPer10mYear": 1060000
+        "gapVsTopAccountBps": 1260,
+        "copLostVsTopPer10mYear": 1260000
       },
       {
         "slug": "nu-colombia-compania-de-financiamiento-s-a",
         "entity": "Nu Colombia",
         "effectiveRateEa": 8.68,
         "balanceCop": 7963557448860,
-        "gapVsTopAccountBps": 232,
-        "copLostVsTopPer10mYear": 232000
+        "gapVsTopAccountBps": 432,
+        "copLostVsTopPer10mYear": 432000
       },
       {
         "slug": "banco-de-bogota-s-a",
         "entity": "Banco de Bogotá",
         "effectiveRateEa": 0.67,
         "balanceCop": 7649212688000,
-        "gapVsTopAccountBps": 1033,
-        "copLostVsTopPer10mYear": 1033000
+        "gapVsTopAccountBps": 1233,
+        "copLostVsTopPer10mYear": 1233000
       },
       {
         "slug": "banco-caja-social-s-a",
         "entity": "Banco Caja Social",
         "effectiveRateEa": 0.85,
         "balanceCop": 6921575703910,
-        "gapVsTopAccountBps": 1015,
-        "copLostVsTopPer10mYear": 1015000
+        "gapVsTopAccountBps": 1215,
+        "copLostVsTopPer10mYear": 1215000
       },
       {
         "slug": "banco-agrario-de-colombia-o-banagrario",
         "entity": "Banco Agrario",
         "effectiveRateEa": 0.71,
         "balanceCop": 3753892279000,
-        "gapVsTopAccountBps": 1029,
-        "copLostVsTopPer10mYear": 1029000
+        "gapVsTopAccountBps": 1229,
+        "copLostVsTopPer10mYear": 1229000
       },
       {
         "slug": "banco-popular",
         "entity": "Banco Popular",
         "effectiveRateEa": 2.27,
         "balanceCop": 3690338643040,
-        "gapVsTopAccountBps": 873,
-        "copLostVsTopPer10mYear": 873000
+        "gapVsTopAccountBps": 1073,
+        "copLostVsTopPer10mYear": 1073000
       }
     ]
   },
